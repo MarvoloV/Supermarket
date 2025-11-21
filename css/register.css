@@ -1,0 +1,316 @@
+/* Helpers mínimos */
+
+.is-hidden {
+	display: none !important;
+}
+
+
+/* Bloque principal */
+
+.register {
+	padding: 3rem 1rem;
+}
+
+@media (min-width: 1024px) {
+	.register {
+		padding: 5rem 1rem;
+	}
+}
+
+.register__container {
+	max-width: 42rem;
+	/* ~ max-w-2xl */
+	margin: 0 auto;
+}
+
+.register__card {
+	background: var(--color-surface, #fff);
+	border-radius: 1rem;
+	/* rounded-2xl */
+	box-shadow: var(--shadow-md);
+	/* shadow-elevated */
+	padding: 2rem;
+	/* p-8 */
+}
+
+.register__header {
+	text-align: center;
+	margin-bottom: 2rem;
+}
+
+.register__title {
+	font-size: 1.875rem;
+	/* text-3xl */
+	line-height: 2.25rem;
+	font-weight: 700;
+	color: var(--color-text-primary, #1E293B);
+	margin-bottom: .5rem;
+}
+
+.register__subtitle {
+	color: var(--color-text-secondary, #64748B);
+}
+
+
+/* Form */
+
+.register__form {
+	display: grid;
+	gap: 1.5rem;
+}
+
+
+/* space-y-6 */
+
+.register__grid {
+	display: grid;
+	gap: 1.5rem;
+}
+
+.register__grid--2 {
+	grid-template-columns: 1fr;
+}
+
+@media (min-width: 768px) {
+	.register__grid--2 {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+.register__field {
+	display: grid;
+	gap: .5rem;
+}
+
+
+/* space-y-2 */
+
+.register__label {
+	font-size: .875rem;
+	font-weight: 500;
+	color: var(--color-text-primary, #1E293B);
+}
+
+
+/* Inputs base */
+
+.register__input {
+	width: 100%;
+	padding: .75rem 1rem;
+	/* py-3 px-4 */
+	border: 1px solid var(--color-border, #E2E8F0);
+	border-radius: .5rem;
+	/* rounded-lg */
+	outline: none;
+	transition: box-shadow .2s var(--easing-smooth), border-color .2s var(--easing-smooth), background-color .2s var(--easing-smooth);
+	background: #fff;
+	color: var(--color-text-primary, #1E293B);
+}
+
+.register__input:focus {
+	border-color: var(--color-primary, #2563EB);
+	box-shadow: 0 0 0 2px rgba(37, 99, 235, .35);
+	/* ring-2 primary */
+}
+
+
+/* Select */
+
+.register__input--select {
+	appearance: none;
+	background-image: linear-gradient(45deg, transparent 50%, var(--color-text-secondary, #64748B) 50%), linear-gradient(135deg, var(--color-text-secondary, #64748B) 50%, transparent 50%), linear-gradient(to right, transparent, transparent);
+	background-position: calc(100% - 20px) center, calc(100% - 15px) center, 100% 0;
+	background-size: 5px 5px, 5px 5px, 1.5em 100%;
+	background-repeat: no-repeat;
+	padding-right: 2.5rem;
+}
+
+
+/* Password input con botón al lado derecho */
+
+.register__password {
+	position: relative;
+}
+
+.register__input--password {
+	padding-right: 3rem;
+	/* pr-12 */
+}
+
+.register__toggle {
+	position: absolute;
+	right: .75rem;
+	/* px-3 aprox */
+	top: 50%;
+	transform: translateY(-50%);
+	display: inline-flex;
+	align-items: center;
+	height: 100%;
+	gap: .25rem;
+	border: 0;
+	background: transparent;
+	color: var(--color-text-secondary, #64748B);
+	transition: color .2s var(--easing-smooth);
+}
+
+.register__toggle:hover {
+	color: var(--color-primary, #2563EB);
+}
+
+
+/* Requisitos contraseña */
+
+.register__help {
+	font-size: .875rem;
+	color: var(--color-text-secondary, #64748B);
+	background: #F9FAFB;
+	/* gray-50 */
+	padding: 1rem;
+	/* p-4 */
+	border-radius: .5rem;
+	/* rounded-lg */
+}
+
+.register__help-title {
+	font-weight: 600;
+	margin-bottom: .5rem;
+	color: var(--color-text-primary, #1E293B);
+}
+
+.register__help-list {
+	display: grid;
+	gap: .25rem;
+}
+
+.register__help-item {
+	display: flex;
+	align-items: center;
+}
+
+.register__check {
+	display: inline-block;
+	width: 1rem;
+	height: 1rem;
+	margin-right: .5rem;
+	color: #9CA3AF;
+	/* gris por defecto */
+	font-weight: 700;
+	line-height: 1rem;
+	text-align: center;
+}
+
+.register__check--ok {
+	color: var(--color-success-500, #10B981);
+}
+
+.register__check--bad {
+	color: #9CA3AF;
+}
+
+
+/* Opciones (checkboxes) */
+
+.register__opts {
+	display: grid;
+	gap: 1rem;
+}
+
+
+/* space-y-4 */
+
+.register__checkbox {
+	display: flex;
+	align-items: flex-start;
+	gap: .75rem;
+}
+
+.register__checkbox-input {
+	width: 1rem;
+	height: 1rem;
+	margin-top: .25rem;
+	border: 1px solid var(--color-border, #E2E8F0);
+	border-radius: .25rem;
+	accent-color: var(--color-primary, #2563EB);
+}
+
+.register__checkbox-input:focus {
+	outline: none;
+	box-shadow: 0 0 0 2px rgba(37, 99, 235, .35);
+}
+
+.register__checkbox-label {
+	font-size: .875rem;
+	color: var(--color-text-secondary, #64748B);
+}
+
+
+/* Links */
+
+.register__link {
+	color: var(--color-primary, #2563EB);
+	text-decoration: none;
+	transition: color .2s var(--easing-smooth);
+}
+
+.register__link:hover {
+	color: #1D4ED8;
+}
+
+
+/* primary-700 */
+
+
+/* Botón submit */
+
+.register__submit {
+	width: 100%;
+	padding: .875rem 1.5rem;
+	/* py-3 px-6 */
+	border-radius: .5rem;
+	/* rounded-lg */
+	font-weight: 500;
+	border: 0;
+	color: #fff;
+	background: var(--color-primary, #2563EB);
+	transition: background-color .2s var(--easing-smooth), box-shadow .2s var(--easing-smooth), opacity .2s var(--easing-smooth);
+}
+
+.register__submit:hover {
+	background: #1D4ED8;
+}
+
+
+/* primary-700 */
+
+.register__submit:focus {
+	box-shadow: 0 0 0 2px rgba(37, 99, 235, .35);
+}
+
+.register__submit.is-disabled {
+	background: #D1D5DB;
+	/* gray-300 */
+	cursor: not-allowed;
+}
+
+
+/* Footer del card */
+
+.register__footer {
+	margin-top: 1.5rem;
+	text-align: center;
+}
+
+.register__footer-text {
+	color: var(--color-text-secondary, #64748B);
+}
+
+.register__footer-link {
+	color: var(--color-primary, #2563EB);
+	font-weight: 600;
+	text-decoration: none;
+	transition: color .2s var(--easing-smooth);
+}
+
+.register__footer-link:hover {
+	color: #1D4ED8;
+}

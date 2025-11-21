@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crear Cuenta - SuperMarket Online</title>
+  <link rel="stylesheet" href="../css/main.css" />
+  <link rel="stylesheet" href="../css/register.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body class="bg-background min-h-screen">
+  
+  <header class="bg-surface shadow-soft sticky top-0 z-50">
+    <div class="container mx-auto px-4">
+      <div class="flex items-center justify-between h-16">
+        <div class="flex items-center space-x-2">
+          <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M7 4V2C7 1.45 7.45 1 8 1H16C16.55 1 17 1.45 17 2V4H20C20.55 4 21 4.45 21 5S20.55 6 20 6H19V19C19 20.1 18.1 21 17 21H7C5.9 21 5 20.1 5 19V6H4C3.45 6 3 5.55 3 5S3.45 4 4 4H7ZM9 3V4H15V3H9ZM7 6V19H17V6H7Z"/>
+            <path d="M9 8V17H11V8H9ZM13 8V17H15V8H13Z"/>
+          </svg>
+          <a href="homepage.html" class="text-xl font-bold text-primary">SuperMarket Online</a>
+        </div>
+        <nav class="hidden md:flex items-center space-x-6">
+          <a href="homepage.html" class="text-text-secondary hover:text-primary transition-colors">Inicio</a>
+          <a href="product_catalog.html" class="text-text-secondary hover:text-primary transition-colors">Catálogo</a>
+          <a href="user_dashboard.html" class="text-text-secondary hover:text-primary transition-colors">Mi Cuenta</a>
+          <a href="order_history.html" class="text-text-secondary hover:text-primary transition-colors">Mis Pedidos</a>
+        </nav>
+        <div class="flex items-center space-x-4">
+          <a href="shopping_cart.html" class="relative p-2 text-text-secondary hover:text-primary transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4m0 0L7 13m0 0l-2.5 5M7 13l2.5 5m0 0h8"/>
+            </svg>
+            <span class="absolute -top-1 -right-1 bg-accent text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">3</span>
+          </a>
+          <button class="md:hidden p-2 text-text-secondary">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Register Section (BEM) -->
+  <section class="register">
+    <div class="register__container">
+      <div class="register__card">
+        <div class="register__header">
+          <h1 class="register__title">Crear Cuenta</h1>
+          <p class="register__subtitle">Únete a SuperMarket Online y disfruta de entregas rápidas</p>
+        </div>
+
+        <!-- Form -->
+        <form id="registerForm" class="register__form">
+          <div class="register__grid register__grid--2">
+            <div class="register__field">
+              <label for="firstName" class="register__label">Nombre *</label>
+              <input type="text" id="firstName" name="firstName" required class="register__input" placeholder="Tu nombre" />
+            </div>
+
+            <div class="register__field">
+              <label for="lastName" class="register__label">Apellidos *</label>
+              <input type="text" id="lastName" name="lastName" required class="register__input" placeholder="Tus apellidos" />
+            </div>
+          </div>
+
+          <div class="register__field">
+            <label for="email" class="register__label">Correo Electrónico *</label>
+            <input type="email" id="email" name="email" required class="register__input" placeholder="tu@email.com" />
+          </div>
+
+          <div class="register__field">
+            <label for="phone" class="register__label">Teléfono *</label>
+            <input type="tel" id="phone" name="phone" required class="register__input" placeholder="999 999 999" />
+          </div>
+
+          <div class="register__grid register__grid--2">
+            <div class="register__field">
+              <label for="district" class="register__label">Distrito *</label>
+              <select id="district" name="district" required class="register__input register__input--select">
+                <option value>Selecciona tu distrito</option>
+                <option value="miraflores">Miraflores</option>
+                <option value="san-isidro">San Isidro</option>
+                <option value="barranco">Barranco</option>
+                <option value="surco">Surco</option>
+                <option value="san-borja">San Borja</option>
+                <option value="la-molina">La Molina</option>
+                <option value="pueblo-libre">Pueblo Libre</option>
+                <option value="magdalena">Magdalena</option>
+                <option value="jesus-maria">Jesús María</option>
+                <option value="lince">Lince</option>
+                <option value="otros">Otros</option>
+              </select>
+            </div>
+
+            <div class="register__field">
+              <label for="address" class="register__label">Dirección *</label>
+              <input type="text" id="address" name="address" required class="register__input" placeholder="Av. Ejemplo 123" />
+            </div>
+          </div>
+
+          <div class="register__grid register__grid--2">
+            <div class="register__field">
+              <label for="password" class="register__label">Contraseña *</label>
+              <div class="register__password">
+                <input type="password" id="password" name="password" required minlength="6" class="register__input register__input--password" placeholder="Mínimo 6 caracteres" />
+                <button type="button" class="register__toggle toggle-password" data-target="password" aria-label="Mostrar/ocultar contraseña">
+                  <svg class="eye-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                  </svg>
+                  <svg class="eye-closed is-hidden" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.875 18.825A10.05 10.05 0 0112 19c-4.478 0-8.268-2.943-9.543-7a9.97 9.97 0 011.563-3.029m5.858.908a3 3 0 114.243 4.243M9.878 9.878l4.242 4.242M9.878 9.878L3 3m6.878 6.878L21 21"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="register__field">
+              <label for="confirmPassword" class="register__label">Confirmar Contraseña *</label>
+              <div class="register__password">
+                <input type="password" id="confirmPassword" name="confirmPassword" required minlength="6" class="register__input register__input--password" placeholder="Repite tu contraseña" />
+                <button type="button" class="register__toggle toggle-password" data-target="confirmPassword" aria-label="Mostrar/ocultar contraseña">
+                  <svg class="eye-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                  </svg>
+                  <svg class="eye-closed is-hidden" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.875 18.825A10.05 10.05 0 0112 19c-4.478 0-8.268-2.943-9.543-7a9.97 9.97 0 011.563-3.029m5.858.908a3 3 0 114.243 4.243M9.878 9.878l4.242 4.242M9.878 9.878L3 3m6.878 6.878L21 21"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="register__help">
+            <p class="register__help-title">La contraseña debe tener:</p>
+            <ul class="register__help-list">
+              <li class="register__help-item">
+                <span id="length-check" class="register__check" aria-hidden="true">✗</span>
+                Al menos 6 caracteres
+              </li>
+              <li class="register__help-item">
+                <span id="match-check" class="register__check" aria-hidden="true">✗</span>
+                Las contraseñas deben coincidir
+              </li>
+            </ul>
+          </div>
+
+          <div class="register__opts">
+            <label class="register__checkbox">
+              <input type="checkbox" id="newsletter" name="newsletter" class="register__checkbox-input" />
+              <span class="register__checkbox-label">Quiero recibir ofertas especiales y noticias por correo electrónico</span>
+            </label>
+
+            <label class="register__checkbox">
+              <input type="checkbox" id="terms" name="terms" class="register__checkbox-input" required />
+              <span class="register__checkbox-label">
+                Acepto los
+                <a href="#" class="register__link">Términos y Condiciones</a>
+                y la
+                <a href="#" class="register__link">Política de Privacidad</a>
+                *
+              </span>
+            </label>
+          </div>
+
+          <button type="submit" id="submitButton" class="register__submit" disabled>
+            Crear Mi Cuenta
+          </button>
+        </form>
+
+        <div class="register__footer">
+          <p class="register__footer-text">
+            ¿Ya tienes una cuenta?
+            <a href="login.html" class="register__footer-link">Inicia sesión aquí</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer (se mantiene como está, usa global) -->
+  <footer class="bg-text-primary text-white py-12">
+    <div class="container mx-auto px-4">
+      <div class="grid md:grid-cols-4 gap-8">
+        <div class="space-y-4">
+          <div class="flex items-center space-x-2">
+            <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M7 4V2C7 1.45 7.45 1 8 1H16C16.55 1 17 1.45 17 2V4H20C20.55 4 21 4.45 21 5S20.55 6 20 6H19V19C19 20.1 18.1 21 17 21H7C5.9 21 5 20.1 5 19V6H4C3.45 6 3 5.55 3 5S3.45 4 4 4H7ZM9 3V4H15V3H9ZM7 6V19H17V6H7Z"/>
+            </svg>
+            <span class="text-xl font-bold">SuperMarket Online</span>
+          </div>
+          <p class="text-secondary-300">Tu supermercado digital de confianza en Perú</p>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4">Enlaces Rápidos</h4>
+          <ul class="space-y-2">
+            <li><a href="homepage.html" class="text-secondary-300 hover:text-white transition-colors">Inicio</a></li>
+            <li><a href="product_catalog.html" class="text-secondary-300 hover:text-white transition-colors">Catálogo</a></li>
+            <li><a href="user_dashboard.html" class="text-secondary-300 hover:text-white transition-colors">Mi Cuenta</a></li>
+            <li><a href="order_history.html" class="text-secondary-300 hover:text-white transition-colors">Mis Pedidos</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4">Atención al Cliente</h4>
+          <ul class="space-y-2">
+            <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-colors">Centro de Ayuda</a></li>
+            <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-colors">Políticas de Entrega</a></li>
+            <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-colors">Términos y Condiciones</a></li>
+            <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-colors">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4">Contacto</h4>
+          <div class="space-y-2">
+            <p class="text-secondary-300">📞 (01) 234-5678</p>
+            <p class="text-secondary-300">📧 info@supermarketonline.pe</p>
+            <p class="text-secondary-300">📍 Lima, Perú</p>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-secondary-600 mt-8 pt-8 text-center">
+        <p class="text-secondary-300">© 2025 SuperMarket Online. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mostrar/ocultar contraseña (mantiene las clases .toggle-password, pero usa .is-hidden)
+    document.querySelectorAll('.toggle-password').forEach(button => {
+      button.addEventListener('click', function () {
+        const targetId = this.getAttribute('data-target');
+        const passwordField = document.getElementById(targetId);
+        const eyeOpen = this.querySelector('.eye-open');
+        const eyeClosed = this.querySelector('.eye-closed');
+
+        if (passwordField.type === 'password') {
+          passwordField.type = 'text';
+          eyeOpen.classList.add('is-hidden');
+          eyeClosed.classList.remove('is-hidden');
+        } else {
+          passwordField.type = 'password';
+          eyeOpen.classList.remove('is-hidden');
+          eyeClosed.classList.add('is-hidden');
+        }
+      });
+    });
+
+    // Validación de contraseña (usa modificadores BEM en vez de clases utilitarias)
+    function validatePassword() {
+      const password = document.getElementById('password').value;
+      const confirmPassword = document.getElementById('confirmPassword').value;
+      const lengthCheck = document.getElementById('length-check');
+      const matchCheck = document.getElementById('match-check');
+      const submitButton = document.getElementById('submitButton');
+
+      // Largo
+      if (password.length >= 6) {
+        lengthCheck.textContent = '✓';
+        lengthCheck.classList.add('register__check--ok');
+        lengthCheck.classList.remove('register__check--bad');
+      } else {
+        lengthCheck.textContent = '✗';
+        lengthCheck.classList.add('register__check--bad');
+        lengthCheck.classList.remove('register__check--ok');
+      }
+
+      // Coincidencia
+      if (password && confirmPassword && password === confirmPassword) {
+        matchCheck.textContent = '✓';
+        matchCheck.classList.add('register__check--ok');
+        matchCheck.classList.remove('register__check--bad');
+      } else {
+        matchCheck.textContent = '✗';
+        matchCheck.classList.add('register__check--bad');
+        matchCheck.classList.remove('register__check--ok');
+      }
+
+      // Habilitar submit
+      const isValid = password.length >= 6 && password === confirmPassword && document.getElementById('terms').checked;
+      submitButton.disabled = !isValid;
+      submitButton.classList.toggle('is-disabled', !isValid);
+    }
+
+    document.getElementById('password').addEventListener('input', validatePassword);
+    document.getElementById('confirmPassword').addEventListener('input', validatePassword);
+    document.getElementById('terms').addEventListener('change', validatePassword);
+
+    // Envío del formulario (demo)
+    document.getElementById('registerForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      const formData = new FormData(e.target);
+      const data = Object.fromEntries(formData);
+
+      const submitButton = e.target.querySelector('button[type="submit"]');
+      const originalText = submitButton.textContent;
+      submitButton.textContent = 'Creando cuenta...';
+      submitButton.disabled = true;
+      submitButton.classList.add('is-disabled');
+
+      setTimeout(() => {
+        submitButton.textContent = originalText;
+        submitButton.disabled = false;
+        submitButton.classList.remove('is-disabled');
+
+        if (data.password === data.confirmPassword && data.terms) {
+          localStorage.setItem('user_registered', 'true');
+          localStorage.setItem('user_email', data.email);
+          localStorage.setItem('user_name', `${data.firstName} ${data.lastName}`);
+
+          alert('¡Cuenta creada exitosamente! Ahora puedes iniciar sesión.');
+          window.location.href = 'login.html';
+        } else {
+          alert('Por favor verifica que todos los campos estén completos y las contraseñas coincidan.');
+        }
+      }, 2000);
+    });
+
+    // Formateo de teléfono
+    document.getElementById('phone').addEventListener('input', function (e) {
+      let value = e.target.value.replace(/\D/g, '');
+      if (value.length <= 9) {
+        value = value.replace(/(\d{3})(\d{3})(\d{3})/, '$1 $2 $3');
+        e.target.value = value.trim();
+      }
+    });
+
+    // Estado inicial
+    validatePassword();
+  </script>
+</body>
+</html>

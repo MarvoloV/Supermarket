@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carrito de Compras - SuperMarket Online</title>
+  <link rel="stylesheet" href="../css/main.css" />
+  <link rel="stylesheet" href="../css/shopping-cart.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fsupermarke6015back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background">
+  <!-- Header Navigation (igual, usa main.css) -->
+  <header class="bg-surface shadow-soft sticky top-0 z-50">
+    <div class="container mx-auto px-4">
+      <div class="flex items-center justify-between h-16">
+        <div class="flex items-center space-x-2">
+          <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M7 4V2C7 1.45 7.45 1 8 1H16C16.55 1 17 1.45 17 2V4H20C20.55 4 21 4.45 21 5S20.55 6 20 6H19V19C19 20.1 18.1 21 17 21H7C5.9 21 5 20.1 5 19V6H4C3.45 6 3 5.55 3 5S3.45 4 4 4H7ZM9 3V4H15V3H9ZM7 6V19H17V6H7Z"/>
+            <path d="M9 8V17H11V8H9ZM13 8V17H15V8H13Z"/>
+          </svg>
+          <span class="text-xl font-bold text-primary">SuperMarket Online</span>
+        </div>
+        <nav class="hidden md:flex items-center space-x-6">
+          <a href="homepage.html" class="text-text-secondary hover:text-primary transition-colors">Inicio</a>
+          <a href="product_catalog.html" class="text-text-secondary hover:text-primary transition-colors">Catálogo</a>
+          <a href="user_dashboard.html" class="text-text-secondary hover:text-primary transition-colors">Mi Cuenta</a>
+          <a href="order_history.html" class="text-text-secondary hover:text-primary transition-colors">Mis Pedidos</a>
+        </nav>
+        <div class="flex items-center space-x-4">
+          <button class="relative p-2 text-text-secondary hover:text-primary transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+            </svg>
+          </button>
+          <a href="shopping_cart.html" class="relative p-2 text-primary font-medium">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4m0 0L7 13m0 0l-2.5 5M7 13l2.5 5m0 0h8"/>
+            </svg>
+            <span class="badge-cart">3</span>
+          </a>
+          <button class="md:hidden p-2 text-text-secondary">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Breadcrumb -->
+  <section class="crumb">
+    <div class="crumb__container">
+      <nav class="crumb__nav">
+        <a href="homepage.html" class="crumb__link">Inicio</a>
+        <span class="crumb__sep" aria-hidden="true"></span>
+        <span class="crumb__current">Carrito de Compras</span>
+      </nav>
+    </div>
+  </section>
+
+  <!-- Carrito -->
+  <main class="cart">
+    <section class="cart__head">
+      <div class="cart__container cart-head">
+        <h1 class="cart-head__title">Mi Carrito</h1>
+        <div class="cart-head__meta"><span class="cart-head__count">3 productos</span></div>
+      </div>
+    </section>
+
+    <section class="cart__content">
+      <div class="cart__container cart-grid">
+        <!-- Items -->
+        <div class="cart-grid__col cart-grid__col--items">
+          <!-- Item 1 -->
+          <article class="cart-item">
+            <div class="cart-item__media">
+              <img class="cart-item__img" src="https://images.pexels.com/photos/1435904/pexels-photo-1435904.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Pollo Entero Fresco" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;">
+            </div>
+            <div class="cart-item__body">
+              <div class="cart-item__row">
+                <div class="cart-item__info">
+                  <h3 class="cart-item__name">Pollo Entero Fresco</h3>
+                  <p class="cart-item__desc">Por kg • Disponible</p>
+                  <div class="pill pill--success">15% descuento</div>
+                </div>
+                <button class="cart-item__remove" aria-label="Eliminar artículo">
+                  <svg class="cart-item__remove-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/>
+                  </svg>
+                </button>
+              </div>
+
+              <div class="cart-item__row cart-item__row--controls">
+                <div class="qty">
+                  <span class="qty__label">Cantidad:</span>
+                  <div class="qty__box">
+                    <button class="qty__btn" aria-label="Disminuir">
+                      <svg class="qty__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 12H4"/></svg>
+                    </button>
+                    <span class="qty__value">2</span>
+                    <button class="qty__btn" aria-label="Aumentar">
+                      <svg class="qty__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="price">
+                  <div class="price__now">S/ 17.00</div>
+                  <div class="price__was">S/ 20.00</div>
+                  <div class="price__unit">S/ 8.50 por kg</div>
+                </div>
+              </div>
+
+            
+            </div>
+          </article>
+
+          <!-- Item 2 -->
+          <article class="cart-item">
+            <div class="cart-item__media">
+              <img class="cart-item__img" src="https://images.pixabay.com/photo/2016/08/11/08/04/vegetables-1584999_960_720.jpg" alt="Tomates Frescos" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;">
+            </div>
+            <div class="cart-item__body">
+              <div class="cart-item__row">
+                <div class="cart-item__info">
+                  <h3 class="cart-item__name">Tomates Frescos</h3>
+                  <p class="cart-item__desc">Por kg • Disponible</p>
+                </div>
+                <button class="cart-item__remove" aria-label="Eliminar artículo">
+                  <svg class="cart-item__remove-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/>
+                  </svg>
+                </button>
+              </div>
+
+              <div class="cart-item__row cart-item__row--controls">
+                <div class="qty">
+                  <span class="qty__label">Cantidad:</span>
+                  <div class="qty__box">
+                    <button class="qty__btn" aria-label="Disminuir"><svg class="qty__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 12H4"/></svg></button>
+                    <span class="qty__value">3</span>
+                    <button class="qty__btn" aria-label="Aumentar"><svg class="qty__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg></button>
+                  </div>
+                </div>
+                <div class="price">
+                  <div class="price__now">S/ 12.60</div>
+                  <div class="price__unit">S/ 4.20 por kg</div>
+                </div>
+              </div>
+
+            
+            </div>
+          </article>
+
+          <!-- Item 3 -->
+          <article class="cart-item">
+            <div class="cart-item__media">
+              <img class="cart-item__img" src="https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=400&q=80" alt="Leche Entera Gloria" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;">
+            </div>
+            <div class="cart-item__body">
+              <div class="cart-item__row">
+                <div class="cart-item__info">
+                  <h3 class="cart-item__name">Leche Entera Gloria</h3>
+                  <p class="cart-item__desc">1 Litro • Disponible</p>
+                  <div class="pill pill--accent">Nuevo</div>
+                </div>
+                <button class="cart-item__remove" aria-label="Eliminar artículo">
+                  <svg class="cart-item__remove-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/>
+                  </svg>
+                </button>
+              </div>
+
+              <div class="cart-item__row cart-item__row--controls">
+                <div class="qty">
+                  <span class="qty__label">Cantidad:</span>
+                  <div class="qty__box">
+                    <button class="qty__btn" aria-label="Disminuir"><svg class="qty__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 12H4"/></svg></button>
+                    <span class="qty__value">1</span>
+                    <button class="qty__btn" aria-label="Aumentar"><svg class="qty__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg></button>
+                  </div>
+                </div>
+                <div class="price">
+                  <div class="price__now">S/ 3.80</div>
+                  <div class="price__unit">Por unidad</div>
+                </div>
+              </div>
+
+            </div>
+          </article>
+
+          <!-- Seguir comprando -->
+          <div class="cart-continue">
+            <a href="product_catalog.html" class="cart-continue__link">
+              <svg class="cart-continue__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+              Continuar Comprando
+            </a>
+          </div>
+        </div>
+
+        <!-- Resumen -->
+        <aside class="cart-grid__col cart-grid__col--summary">
+          <div class="summary">
+            <h2 class="summary__title">Resumen del Pedido</h2>
+
+            <div class="summary__rows">
+              <div class="summary__row"><span>Subtotal (3 productos)</span><span class="summary__val">S/ 33.40</span></div>
+              <div class="summary__row"><span>Descuentos</span><span class="summary__val summary__val--ok">-S/ 3.00</span></div>
+              <div class="summary__row"><span>Delivery</span><span class="summary__val">S/ 8.00</span></div>
+              <div class="summary__row"><span>IGV (18%)</span><span class="summary__val">S/ 6.91</span></div>
+              <div class="summary__divider"></div>
+              <div class="summary__row summary__row--total"><span>Total</span><span class="summary__total">S/ 45.31</span></div>
+            </div>
+
+            <div class="summary__coupon">
+              <label class="summary__label">Código Promocional</label>
+              <div class="summary__coupon-box">
+                <input type="text" placeholder="Ingresa tu código" class="summary__input" />
+                <button class="btn-secondary summary__apply">Aplicar</button>
+              </div>
+            </div>
+
+            <div class="summary__delivery">
+              <h3 class="summary__subtitle">Opciones de Entrega</h3>
+              <label class="option">
+                <input type="radio" name="delivery" value="standard" checked />
+                <div class="option__body">
+                  <div class="option__title">Entrega Estándar</div>
+                  <div class="option__desc">2-4 horas • S/ 8.00</div>
+                </div>
+              </label>
+              <label class="option">
+                <input type="radio" name="delivery" value="express" />
+                <div class="option__body">
+                  <div class="option__title">Entrega Express</div>
+                  <div class="option__desc">1-2 horas • S/ 15.00</div>
+                </div>
+              </label>
+            </div>
+
+           
+
+            <div class="summary__eta">
+              <div class="summary__eta-head">
+                <svg class="summary__eta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                <span class="summary__eta-title">Entrega Estimada</span>
+              </div>
+              <p class="summary__eta-text">Hoy entre 2:00 PM - 6:00 PM</p>
+            </div>
+
+            <button class="btn-primary summary__checkout">Proceder al Pago</button>
+
+            <div class="summary__free">
+              <p class="summary__free-text">
+                Agrega <span class="summary__accent">S/ 34.69</span> más para obtener <span class="summary__ok">envío gratis</span>
+              </p>
+              <div class="progress">
+                <div class="progress__bar" style="width:56.6%"></div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Recomendados -->
+    <section class="reco">
+      <div class="reco__container">
+        <div class="reco__head">
+          <h2 class="reco__title">También te puede interesar</h2>
+          <p class="reco__subtitle">Productos relacionados con tu carrito</p>
+        </div>
+
+        <div class="reco__grid">
+          <!-- Card 1 -->
+          <article class="reco-card">
+            <div class="reco-card__media">
+              <img class="reco-card__img" src="https://images.pixabay.com/photo/2014/12/11/02/55/bread-563593_960_720.jpg" alt="Pan Integral Bimbo" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;">
+            </div>
+            <div class="reco-card__body">
+              <h3 class="reco-card__name">Pan Integral Bimbo</h3>
+              <p class="reco-card__meta">500g</p>
+              <div class="reco-card__price">S/ 5.50</div>
+              <button class="btn-primary reco-card__add">Agregar</button>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="reco-card">
+            <div class="reco-card__media">
+              <img class="reco-card__img" src="https://images.pexels.com/photos/4099238/pexels-photo-4099238.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Detergente Ariel" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;">
+            </div>
+            <div class="reco-card__body">
+              <h3 class="reco-card__name">Detergente Ariel</h3>
+              <p class="reco-card__meta">1kg</p>
+              <div class="reco-card__price">S/ 12.90</div>
+              <button class="btn-primary reco-card__add">Agregar</button>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="reco-card">
+            <div class="reco-card__media">
+              <img class="reco-card__img" src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=400&q=80" alt="Champú Head & Shoulders" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;">
+            </div>
+            <div class="reco-card__body">
+              <h3 class="reco-card__name">Champú Head & Shoulders</h3>
+              <p class="reco-card__meta">400ml</p>
+              <div class="reco-card__price">S/ 18.50</div>
+              <button class="btn-primary reco-card__add">Agregar</button>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="reco-card">
+            <div class="reco-card__media">
+              <img class="reco-card__img" src="https://images.pexels.com/photos/264636/pexels-photo-264636.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Arroz Extra" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;">
+            </div>
+            <div class="reco-card__body">
+              <h3 class="reco-card__name">Arroz Extra</h3>
+              <p class="reco-card__meta">5kg</p>
+              <div class="reco-card__price">S/ 22.00</div>
+              <button class="btn-primary reco-card__add">Agregar</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (igual, usa main.css) -->
+  <footer class="bg-text-primary text-white py-12">
+    <div class="container mx-auto px-4">
+      <div class="grid md:grid-cols-4 gap-8">
+        <div class="space-y-4">
+          <div class="flex items-center space-x-2">
+            <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M7 4V2C7 1.45 7.45 1 8 1H16C16.55 1 17 1.45 17 2V4H20C20.55 4 21 4.45 21 5S20.55 6 20 6H19V19C19 20.1 18.1 21 17 21H7C5.9 21 5 20.1 5 19V6H4C3.45 6 3 5.55 3 5S3.45 4 4 4H7ZM9 3V4H15V3H9ZM7 6V19H17V6H7Z"/>
+            </svg>
+            <span class="text-xl font-bold">SuperMarket Online</span>
+          </div>
+          <p class="text-secondary-300">Tu supermercado digital de confianza en Perú</p>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4">Enlaces Rápidos</h4>
+          <ul class="space-y-2">
+            <li><a href="homepage.html" class="text-secondary-300 hover:text-white transition-colors">Inicio</a></li>
+            <li><a href="product_catalog.html" class="text-secondary-300 hover:text-white transition-colors">Catálogo</a></li>
+            <li><a href="user_dashboard.html" class="text-secondary-300 hover:text-white transition-colors">Mi Cuenta</a></li>
+            <li><a href="order_history.html" class="text-secondary-300 hover:text-white transition-colors">Mis Pedidos</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4">Atención al Cliente</h4>
+          <ul class="space-y-2">
+            <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-colors">Centro de Ayuda</a></li>
+            <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-colors">Políticas de Entrega</a></li>
+            <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-colors">Términos y Condiciones</a></li>
+            <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-colors">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4">Contacto</h4>
+          <div class="space-y-2">
+            <p class="text-secondary-300">📞 (01) 234-5678</p>
+            <p class="text-secondary-300">📧 info@supermarketonline.pe</p>
+            <p class="text-secondary-300">📍 Lima, Perú</p>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-secondary-600 mt-8 pt-8 text-center">
+        <p class="text-secondary-300">© 2025 SuperMarket Online. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón chat flotante -->
+  <button class="fixed bottom-6 right-6 bg-primary text-white p-4 rounded-full shadow-floating hover:bg-primary-700 transition-colors z-50" aria-label="Abrir chat">
+    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+    </svg>
+  </button>
+</body>
+</html>

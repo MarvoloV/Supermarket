@@ -1,0 +1,1516 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pollo Entero Fresco - SuperMarket Online</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  </head>
+  <body class="bg-background">
+    <!-- Header Navigation -->
+    <header class="bg-surface shadow-soft sticky top-0 z-50">
+      <div class="container mx-auto px-4">
+        <div class="flex items-center justify-between h-16">
+          <!-- Logo -->
+          <div class="flex items-center space-x-2">
+            <svg
+              class="w-8 h-8 text-primary"
+              fill="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M7 4V2C7 1.45 7.45 1 8 1H16C16.55 1 17 1.45 17 2V4H20C20.55 4 21 4.45 21 5S20.55 6 20 6H19V19C19 20.1 18.1 21 17 21H7C5.9 21 5 20.1 5 19V6H4C3.45 6 3 5.55 3 5S3.45 4 4 4H7ZM9 3V4H15V3H9ZM7 6V19H17V6H7Z"
+              />
+              <path d="M9 8V17H11V8H9ZM13 8V17H15V8H13Z" />
+            </svg>
+            <span class="text-xl font-bold text-primary"
+              >SuperMarket Online</span
+            >
+          </div>
+
+          <!-- Navigation Links -->
+          <nav class="hidden md:flex items-center space-x-6">
+            <a
+              href="homepage.html"
+              class="text-text-secondary hover:text-primary transition-colors"
+              >Inicio</a
+            >
+            <a href="product_catalog.html" class="text-primary font-medium"
+              >Catálogo</a
+            >
+            <a
+              href="user_dashboard.html"
+              class="text-text-secondary hover:text-primary transition-colors"
+              >Mi Cuenta</a
+            >
+            <a
+              href="order_history.html"
+              class="text-text-secondary hover:text-primary transition-colors"
+              >Mis Pedidos</a
+            >
+          </nav>
+
+          <!-- Cart and User Actions -->
+          <div class="flex items-center space-x-4">
+            <button
+              class="relative p-2 text-text-secondary hover:text-primary transition-colors"
+            >
+              <svg
+                class="w-6 h-6"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+                />
+              </svg>
+            </button>
+            <a
+              href="shopping_cart.html"
+              class="relative p-2 text-text-secondary hover:text-primary transition-colors"
+            >
+              <svg
+                class="w-6 h-6"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M3 3h2l.4 2M7 13h10l4-8H5.4m0 0L7 13m0 0l-2.5 5M7 13l2.5 5m0 0h8"
+                />
+              </svg>
+              <span
+                class="absolute -top-1 -right-1 bg-accent text-white text-xs rounded-full w-5 h-5 flex items-center justify-center"
+                >3</span
+              >
+            </a>
+            <button class="md:hidden p-2 text-text-secondary">
+              <svg
+                class="w-6 h-6"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h16M4 18h16"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Breadcrumb Navigation -->
+    <section class="bg-surface border-b border-border">
+      <div class="container mx-auto px-4 py-3">
+        <nav class="flex items-center space-x-2 text-sm">
+          <a
+            href="homepage.html"
+            class="text-text-secondary hover:text-primary transition-colors"
+            >Inicio</a
+          >
+          <svg
+            class="w-4 h-4 text-text-secondary"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M9 5l7 7-7 7"
+            />
+          </svg>
+          <a
+            href="product_catalog.html"
+            class="text-text-secondary hover:text-primary transition-colors"
+            >Catálogo</a
+          >
+          <svg
+            class="w-4 h-4 text-text-secondary"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M9 5l7 7-7 7"
+            />
+          </svg>
+          <a
+            href="product_catalog.html"
+            class="text-text-secondary hover:text-primary transition-colors"
+            >Carnes y Aves</a
+          >
+          <svg
+            class="w-4 h-4 text-text-secondary"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M9 5l7 7-7 7"
+            />
+          </svg>
+          <span class="text-text-primary font-medium">Pollo Entero Fresco</span>
+        </nav>
+      </div>
+    </section>
+
+    <!-- Product Details Main Section -->
+    <section class="py-8 bg-background">
+      <div class="container mx-auto px-4">
+        <div class="grid lg:grid-cols-2 gap-12">
+          <!-- Product Image Gallery -->
+          <div class="space-y-4">
+            <!-- Main Product Image -->
+            <div
+              class="relative bg-surface rounded-xl overflow-hidden shadow-soft"
+            >
+              <img
+                id="mainProductImage"
+                src="https://images.pexels.com/photos/1435904/pexels-photo-1435904.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Pollo Entero Fresco"
+                class="w-full h-96 lg:h-[500px] object-cover cursor-zoom-in"
+                loading="lazy"
+                onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;"
+              />
+
+              <!-- Zoom Icon -->
+              <div
+                class="absolute top-4 right-4 bg-surface bg-opacity-90 p-2 rounded-full"
+              >
+                <svg
+                  class="w-5 h-5 text-text-secondary"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+                  />
+                </svg>
+              </div>
+
+              <!-- Discount Badge -->
+              <div class="absolute top-4 left-4">
+                <span
+                  class="bg-success text-white text-sm font-semibold px-3 py-1 rounded-full"
+                  >-15%</span
+                >
+              </div>
+            </div>
+
+            <!-- Thumbnail Gallery -->
+            <div class="grid grid-cols-4 gap-3">
+              <button
+                class="thumbnail-btn bg-surface rounded-lg overflow-hidden border-2 border-primary shadow-soft"
+                onclick="changeMainImage(this)"
+              >
+                <img
+                  src="https://images.pexels.com/photos/1435904/pexels-photo-1435904.jpeg?auto=compress&cs=tinysrgb&w=200"
+                  alt="Vista principal"
+                  class="w-full h-20 object-cover"
+                  loading="lazy"
+                  onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;"
+                />
+              </button>
+              <button
+                class="thumbnail-btn bg-surface rounded-lg overflow-hidden border-2 border-border hover:border-primary transition-colors"
+                onclick="changeMainImage(this)"
+              >
+                <img
+                  src="https://images.pixabay.com/photo/2016/12/26/17/28/spit-roasted-chickens-1932834_960_720.jpg"
+                  alt="Vista lateral"
+                  class="w-full h-20 object-cover"
+                  loading="lazy"
+                  onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;"
+                />
+              </button>
+              <button
+                class="thumbnail-btn bg-surface rounded-lg overflow-hidden border-2 border-border hover:border-primary transition-colors"
+                onclick="changeMainImage(this)"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1518492104633-130d0cc84637?auto=format&fit=crop&w=200&q=80"
+                  alt="Detalle del producto"
+                  class="w-full h-20 object-cover"
+                  loading="lazy"
+                  onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;"
+                />
+              </button>
+              <button
+                class="thumbnail-btn bg-surface rounded-lg overflow-hidden border-2 border-border hover:border-primary transition-colors"
+                onclick="changeMainImage(this)"
+              >
+                <img
+                  src="https://images.pexels.com/photos/2338407/pexels-photo-2338407.jpeg?auto=compress&cs=tinysrgb&w=200"
+                  alt="Empaque del producto"
+                  class="w-full h-20 object-cover"
+                  loading="lazy"
+                  onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;"
+                />
+              </button>
+            </div>
+          </div>
+
+          <!-- Product Information -->
+          <div class="space-y-6">
+            <!-- Product Title and Rating -->
+            <div>
+              <h1 class="text-3xl font-bold text-text-primary mb-2">
+                Pollo Entero Fresco
+              </h1>
+              <div class="flex items-center gap-4 mb-4">
+                <div class="flex items-center gap-1">
+                  <div class="flex text-accent">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                      <path
+                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"
+                      />
+                    </svg>
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                      <path
+                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"
+                      />
+                    </svg>
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                      <path
+                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"
+                      />
+                    </svg>
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                      <path
+                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"
+                      />
+                    </svg>
+                    <svg
+                      class="w-5 h-5 text-secondary-300 fill-current"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"
+                      />
+                    </svg>
+                  </div>
+                  <span class="text-text-secondary text-sm ml-2"
+                    >4.2 (127 reseñas)</span
+                  >
+                </div>
+                <span class="text-success text-sm font-medium">✓ En Stock</span>
+              </div>
+            </div>
+
+            <!-- Price Section -->
+            <div class="bg-surface p-6 rounded-xl border border-border">
+              <div class="flex items-center gap-4 mb-4">
+                <span class="text-3xl font-bold text-primary">S/ 8.50</span>
+                <span class="text-lg text-text-secondary line-through"
+                  >S/ 10.00</span
+                >
+                <span
+                  class="bg-success text-white text-sm px-2 py-1 rounded-full"
+                  >Ahorra S/ 1.50</span
+                >
+              </div>
+              <p class="text-text-secondary text-sm">
+                Precio por kilogramo • IVA incluido
+              </p>
+            </div>
+
+            <!-- Product Description -->
+            <div>
+              <h3 class="text-lg font-semibold text-text-primary mb-3">
+                Descripción del Producto
+              </h3>
+              <p class="text-text-secondary leading-relaxed">
+                Pollo entero fresco de primera calidad, criado en granjas
+                locales con alimentación natural. Perfecto para preparar al
+                horno, a la parrilla o en guisos familiares. Producto
+                refrigerado que mantiene toda su frescura y sabor. Peso
+                aproximado entre 1.2 - 1.8 kg.
+              </p>
+            </div>
+
+            <!-- Quantity and Add to Cart -->
+            <div class="space-y-4">
+              <div>
+                <label class="block text-sm font-medium text-text-primary mb-2"
+                  >Cantidad</label
+                >
+                <div class="flex items-center gap-3">
+                  <div
+                    class="flex items-center border border-border rounded-md"
+                  >
+                    <button
+                      class="p-2 hover:bg-secondary-100 transition-colors"
+                      onclick="decreaseQuantity()"
+                    >
+                      <svg
+                        class="w-4 h-4 text-text-secondary"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M20 12H4"
+                        />
+                      </svg>
+                    </button>
+                    <input
+                      type="number"
+                      id="quantity"
+                      value="1"
+                      min="1"
+                      max="10"
+                      class="w-16 text-center border-0 focus:outline-none"
+                    />
+                    <button
+                      class="p-2 hover:bg-secondary-100 transition-colors"
+                      onclick="increaseQuantity()"
+                    >
+                      <svg
+                        class="w-4 h-4 text-text-secondary"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M12 6v6m0 0v6m0-6h6m-6 0H6"
+                        />
+                      </svg>
+                    </button>
+                  </div>
+                  <span class="text-text-secondary text-sm"
+                    >kg disponibles: 25</span
+                  >
+                </div>
+              </div>
+
+              <div class="flex gap-3">
+                <button
+                  class="flex-1 bg-primary text-white py-3 px-6 rounded-md hover:bg-primary-700 transition-colors font-medium"
+                >
+                  Agregar al Carrito
+                </button>
+                <button
+                  class="p-3 border border-border rounded-md hover:bg-secondary-100 transition-colors"
+                >
+                  <svg
+                    class="w-6 h-6 text-text-secondary"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- Social Sharing -->
+            <div>
+              <h4 class="text-sm font-medium text-text-primary mb-3">
+                Compartir
+              </h4>
+              <div class="flex gap-3">
+                <button
+                  class="p-2 bg-blue-500 text-white rounded-md hover:bg-blue-600 transition-colors"
+                >
+                  <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path
+                      d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"
+                    />
+                  </svg>
+                </button>
+                <button
+                  class="p-2 bg-blue-600 text-white rounded-md hover:bg-blue-700 transition-colors"
+                >
+                  <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path
+                      d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
+                    />
+                  </svg>
+                </button>
+                <button
+                  class="p-2 bg-green-500 text-white rounded-md hover:bg-green-600 transition-colors"
+                >
+                  <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path
+                      d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Information Tabs -->
+    <section class="py-8 bg-surface">
+      <div class="container mx-auto px-4">
+        <div class="max-w-4xl mx-auto">
+          <!-- Tab Navigation -->
+          <div class="border-b border-border mb-8">
+            <nav class="flex space-x-8">
+              <button
+                class="tab-btn active py-4 px-2 border-b-2 border-primary text-primary font-medium"
+                onclick="showTab('nutritional')"
+              >
+                Información Nutricional
+              </button>
+              <button
+                class="tab-btn py-4 px-2 border-b-2 border-transparent text-text-secondary hover:text-primary transition-colors"
+                onclick="showTab('specifications')"
+              >
+                Especificaciones
+              </button>
+              <button
+                class="tab-btn py-4 px-2 border-b-2 border-transparent text-text-secondary hover:text-primary transition-colors"
+                onclick="showTab('storage')"
+              >
+                Almacenamiento
+              </button>
+            </nav>
+          </div>
+
+          <!-- Tab Content -->
+          <div id="nutritional" class="tab-content">
+            <div class="grid md:grid-cols-2 gap-8">
+              <div>
+                <h3 class="text-lg font-semibold text-text-primary mb-4">
+                  Valores Nutricionales (por 100g)
+                </h3>
+                <div class="space-y-3">
+                  <div
+                    class="flex justify-between py-2 border-b border-border-light"
+                  >
+                    <span class="text-text-secondary">Calorías</span>
+                    <span class="font-medium text-text-primary">165 kcal</span>
+                  </div>
+                  <div
+                    class="flex justify-between py-2 border-b border-border-light"
+                  >
+                    <span class="text-text-secondary">Proteínas</span>
+                    <span class="font-medium text-text-primary">31g</span>
+                  </div>
+                  <div
+                    class="flex justify-between py-2 border-b border-border-light"
+                  >
+                    <span class="text-text-secondary">Grasas</span>
+                    <span class="font-medium text-text-primary">3.6g</span>
+                  </div>
+                  <div
+                    class="flex justify-between py-2 border-b border-border-light"
+                  >
+                    <span class="text-text-secondary">Carbohidratos</span>
+                    <span class="font-medium text-text-primary">0g</span>
+                  </div>
+                  <div
+                    class="flex justify-between py-2 border-b border-border-light"
+                  >
+                    <span class="text-text-secondary">Sodio</span>
+                    <span class="font-medium text-text-primary">70mg</span>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <h3 class="text-lg font-semibold text-text-primary mb-4">
+                  Beneficios
+                </h3>
+                <ul class="space-y-2">
+                  <li class="flex items-start gap-2">
+                    <svg
+                      class="w-5 h-5 text-success mt-0.5"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                        clip-rule="evenodd"
+                      />
+                    </svg>
+                    <span class="text-text-secondary"
+                      >Alto contenido en proteínas</span
+                    >
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <svg
+                      class="w-5 h-5 text-success mt-0.5"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                        clip-rule="evenodd"
+                      />
+                    </svg>
+                    <span class="text-text-secondary"
+                      >Bajo en grasas saturadas</span
+                    >
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <svg
+                      class="w-5 h-5 text-success mt-0.5"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                        clip-rule="evenodd"
+                      />
+                    </svg>
+                    <span class="text-text-secondary">Rico en vitaminas B</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <svg
+                      class="w-5 h-5 text-success mt-0.5"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                        clip-rule="evenodd"
+                      />
+                    </svg>
+                    <span class="text-text-secondary"
+                      >Fuente de fósforo y selenio</span
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div id="specifications" class="tab-content hidden">
+            <div class="grid md:grid-cols-2 gap-8">
+              <div>
+                <h3 class="text-lg font-semibold text-text-primary mb-4">
+                  Especificaciones del Producto
+                </h3>
+                <div class="space-y-3">
+                  <div
+                    class="flex justify-between py-2 border-b border-border-light"
+                  >
+                    <span class="text-text-secondary">Origen</span>
+                    <span class="font-medium text-text-primary">Perú</span>
+                  </div>
+                  <div
+                    class="flex justify-between py-2 border-b border-border-light"
+                  >
+                    <span class="text-text-secondary">Peso aproximado</span>
+                    <span class="font-medium text-text-primary"
+                      >1.2 - 1.8 kg</span
+                    >
+                  </div>
+                  <div
+                    class="flex justify-between py-2 border-b border-border-light"
+                  >
+                    <span class="text-text-secondary">Tipo de crianza</span>
+                    <span class="font-medium text-text-primary">Granja</span>
+                  </div>
+                  <div
+                    class="flex justify-between py-2 border-b border-border-light"
+                  >
+                    <span class="text-text-secondary">Alimentación</span>
+                    <span class="font-medium text-text-primary">Natural</span>
+                  </div>
+                  <div
+                    class="flex justify-between py-2 border-b border-border-light"
+                  >
+                    <span class="text-text-secondary">Certificación</span>
+                    <span class="font-medium text-text-primary">SENASA</span>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <h3 class="text-lg font-semibold text-text-primary mb-4">
+                  Información Adicional
+                </h3>
+                <div class="space-y-4">
+                  <div>
+                    <h4 class="font-medium text-text-primary mb-2">
+                      Preparación Recomendada
+                    </h4>
+                    <p class="text-text-secondary text-sm">
+                      Ideal para hornear, asar a la parrilla o preparar en
+                      guisos. Tiempo de cocción aproximado: 20 minutos por cada
+                      500g a 180°C.
+                    </p>
+                  </div>
+                  <div>
+                    <h4 class="font-medium text-text-primary mb-2">
+                      Alérgenos
+                    </h4>
+                    <p class="text-text-secondary text-sm">
+                      No contiene alérgenos conocidos. Procesado en
+                      instalaciones que pueden manejar otros productos cárnicos.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="storage" class="tab-content hidden">
+            <div class="grid md:grid-cols-2 gap-8">
+              <div>
+                <h3 class="text-lg font-semibold text-text-primary mb-4">
+                  Instrucciones de Almacenamiento
+                </h3>
+                <div class="space-y-4">
+                  <div class="flex items-start gap-3">
+                    <svg
+                      class="w-6 h-6 text-primary mt-1"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 100 4m0-4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 100 4m0-4v2m0-6V4"
+                      />
+                    </svg>
+                    <div>
+                      <h4 class="font-medium text-text-primary">
+                        Refrigeración
+                      </h4>
+                      <p class="text-text-secondary text-sm">
+                        Mantener refrigerado entre 0°C y 4°C
+                      </p>
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-3">
+                    <svg
+                      class="w-6 h-6 text-primary mt-1"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                      />
+                    </svg>
+                    <div>
+                      <h4 class="font-medium text-text-primary">Vida Útil</h4>
+                      <p class="text-text-secondary text-sm">
+                        3-5 días en refrigerador, 6 meses congelado
+                      </p>
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-3">
+                    <svg
+                      class="w-6 h-6 text-primary mt-1"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M12 9v3m0 0v3m0-3h3m-3 0H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z"
+                      />
+                    </svg>
+                    <div>
+                      <h4 class="font-medium text-text-primary">Congelación</h4>
+                      <p class="text-text-secondary text-sm">
+                        Se puede congelar hasta -18°C
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <h3 class="text-lg font-semibold text-text-primary mb-4">
+                  Consejos de Seguridad
+                </h3>
+                <div class="bg-warning-100 p-4 rounded-lg">
+                  <div class="flex items-start gap-3">
+                    <svg
+                      class="w-6 h-6 text-warning mt-1"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L3.732 16.5c-.77.833.192 2.5 1.732 2.5z"
+                      />
+                    </svg>
+                    <div>
+                      <h4 class="font-medium text-warning-600 mb-2">
+                        Importante
+                      </h4>
+                      <ul class="text-warning-700 text-sm space-y-1">
+                        <li>• Cocinar completamente antes del consumo</li>
+                        <li>
+                          • No dejar a temperatura ambiente por más de 2 horas
+                        </li>
+                        <li>• Lavar las manos antes y después de manipular</li>
+                        <li>• Usar tablas de cortar separadas para carnes</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <section class="py-12 bg-background">
+      <div class="container mx-auto px-4">
+        <div class="max-w-4xl mx-auto">
+          <div class="flex items-center justify-between mb-8">
+            <h2 class="text-2xl font-bold text-text-primary">
+              Reseñas de Clientes
+            </h2>
+            <button class="btn-primary">Escribir Reseña</button>
+          </div>
+
+          <!-- Review Summary -->
+          <div class="bg-surface p-6 rounded-xl border border-border mb-8">
+            <div class="grid md:grid-cols-2 gap-8">
+              <div class="text-center">
+                <div class="text-4xl font-bold text-primary mb-2">4.2</div>
+                <div class="flex justify-center text-accent mb-2">
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                    <path
+                      d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"
+                    />
+                  </svg>
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                    <path
+                      d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"
+                    />
+                  </svg>
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                    <path
+                      d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"
+                    />
+                  </svg>
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                    <path
+                      d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"
+                    />
+                  </svg>
+                  <svg
+                    class="w-5 h-5 text-secondary-300 fill-current"
+                    viewBox="0 0 20 20"
+                  >
+                    <path
+                      d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"
+                    />
+                  </svg>
+                </div>
+                <p class="text-text-secondary">Basado en 127 reseñas</p>
+              </div>
+              <div class="space-y-2">
+                <div class="flex items-center gap-3">
+                  <span class="text-sm text-text-secondary w-8">5★</span>
+                  <div class="flex-1 bg-secondary-200 rounded-full h-2">
+                    <div
+                      class="bg-accent h-2 rounded-full"
+                      style="width: 65%"
+                    ></div>
+                  </div>
+                  <span class="text-sm text-text-secondary w-8">83</span>
+                </div>
+                <div class="flex items-center gap-3">
+                  <span class="text-sm text-text-secondary w-8">4★</span>
+                  <div class="flex-1 bg-secondary-200 rounded-full h-2">
+                    <div
+                      class="bg-accent h-2 rounded-full"
+                      style="width: 20%"
+                    ></div>
+                  </div>
+                  <span class="text-sm text-text-secondary w-8">25</span>
+                </div>
+                <div class="flex items-center gap-3">
+                  <span class="text-sm text-text-secondary w-8">3★</span>
+                  <div class="flex-1 bg-secondary-200 rounded-full h-2">
+                    <div
+                      class="bg-accent h-2 rounded-full"
+                      style="width: 10%"
+                    ></div>
+                  </div>
+                  <span class="text-sm text-text-secondary w-8">12</span>
+                </div>
+                <div class="flex items-center gap-3">
+                  <span class="text-sm text-text-secondary w-8">2★</span>
+                  <div class="flex-1 bg-secondary-200 rounded-full h-2">
+                    <div
+                      class="bg-accent h-2 rounded-full"
+                      style="width: 3%"
+                    ></div>
+                  </div>
+                  <span class="text-sm text-text-secondary w-8">4</span>
+                </div>
+                <div class="flex items-center gap-3">
+                  <span class="text-sm text-text-secondary w-8">1★</span>
+                  <div class="flex-1 bg-secondary-200 rounded-full h-2">
+                    <div
+                      class="bg-accent h-2 rounded-full"
+                      style="width: 2%"
+                    ></div>
+                  </div>
+                  <span class="text-sm text-text-secondary w-8">3</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Individual Reviews -->
+          <div class="space-y-6">
+            <!-- Review 1 -->
+            <div class="bg-surface p-6 rounded-xl border border-border">
+              <div class="flex items-start gap-4">
+                <div
+                  class="w-12 h-12 bg-primary-100 rounded-full flex items-center justify-center"
+                >
+                  <span class="text-primary font-semibold">MC</span>
+                </div>
+                <div class="flex-1">
+                  <div class="flex items-center gap-3 mb-2">
+                    <h4 class="font-semibold text-text-primary">
+                      María Carmen
+                    </h4>
+                    <div class="flex text-accent">
+                      <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                        <path
+                          d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"
+                        />
+                      </svg>
+                      <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                        <path
+                          d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"
+                        />
+                      </svg>
+                      <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                        <path
+                          d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"
+                        />
+                      </svg>
+                      <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                        <path
+                          d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"
+                        />
+                      </svg>
+                      <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                        <path
+                          d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"
+                        />
+                      </svg>
+                    </div>
+                    <span class="text-text-secondary text-sm">Hace 2 días</span>
+                  </div>
+                  <p class="text-text-secondary mb-3">
+                    Excelente calidad del pollo, muy fresco y tierno. Lo preparé
+                    al horno y quedó delicioso. La entrega fue puntual y el
+                    empaque muy bueno. Definitivamente lo volvería a comprar.
+                  </p>
+                  <div class="flex items-center gap-4 text-sm">
+                    <button
+                      class="text-text-secondary hover:text-primary transition-colors flex items-center gap-1"
+                    >
+                      <svg
+                        class="w-4 h-4"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M14 10h4.764a2 2 0 011.789 2.894l-3.5 7A2 2 0 0115.263 21h-4.017c-.163 0-.326-.02-.485-.06L7 20m7-10V5a2 2 0 00-2-2h-.095c-.5 0-.905.405-.905.905 0 .714-.211 1.412-.608 2.006L7 11v9m7-10h-2M7 20H5a2 2 0 01-2-2v-6a2 2 0 012-2h2.5"
+                        />
+                      </svg>
+                      Útil (12)
+                    </button>
+                    <button
+                      class="text-text-secondary hover:text-primary transition-colors"
+                    >
+                      Responder
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="bg-surface p-6 rounded-xl border border-border">
+              <div class="flex items-start gap-4">
+                <div
+                  class="w-12 h-12 bg-accent-100 rounded-full flex items-center justify-center"
+                >
+                  <span class="text-accent font-semibold">JR</span>
+                </div>
+                <div class="flex-1">
+                  <div class="flex items-center gap-3 mb-2">
+                    <h4 class="font-semibold text-text-primary">
+                      José Rodríguez
+                    </h4>
+                    <div class="flex text-accent">
+                      <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                        <path
+                          d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"
+                        />
+                      </svg>
+                      <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                        <path
+                          d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"
+                        />
+                      </svg>
+                      <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                        <path
+                          d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"
+                        />
+                      </svg>
+                      <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                        <path
+                          d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"
+                        />
+                      </svg>
+                      <svg
+                        class="w-4 h-4 text-secondary-300 fill-current"
+                        viewBox="0 0 20 20"
+                      >
+                        <path
+                          d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"
+                        />
+                      </svg>
+                    </div>
+                    <span class="text-text-secondary text-sm"
+                      >Hace 1 semana</span
+                    >
+                  </div>
+                  <p class="text-text-secondary mb-3">
+                    Buen producto en general. El pollo llegó fresco y en buen
+                    estado. El precio es competitivo comparado con otros
+                    supermercados. Solo le falta un poco más de sabor, pero está
+                    bien.
+                  </p>
+                  <div class="flex items-center gap-4 text-sm">
+                    <button
+                      class="text-text-secondary hover:text-primary transition-colors flex items-center gap-1"
+                    >
+                      <svg
+                        class="w-4 h-4"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M14 10h4.764a2 2 0 011.789 2.894l-3.5 7A2 2 0 0115.263 21h-4.017c-.163 0-.326-.02-.485-.06L7 20m7-10V5a2 2 0 00-2-2h-.095c-.5 0-.905.405-.905.905 0 .714-.211 1.412-.608 2.006L7 11v9m7-10h-2M7 20H5a2 2 0 01-2-2v-6a2 2 0 012-2h2.5"
+                        />
+                      </svg>
+                      Útil (8)
+                    </button>
+                    <button
+                      class="text-text-secondary hover:text-primary transition-colors"
+                    >
+                      Responder
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="bg-surface p-6 rounded-xl border border-border">
+              <div class="flex items-start gap-4">
+                <div
+                  class="w-12 h-12 bg-success-100 rounded-full flex items-center justify-center"
+                >
+                  <span class="text-success font-semibold">AL</span>
+                </div>
+                <div class="flex-1">
+                  <div class="flex items-center gap-3 mb-2">
+                    <h4 class="font-semibold text-text-primary">Ana López</h4>
+                    <div class="flex text-accent">
+                      <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                        <path
+                          d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"
+                        />
+                      </svg>
+                      <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                        <path
+                          d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"
+                        />
+                      </svg>
+                      <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                        <path
+                          d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"
+                        />
+                      </svg>
+                      <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                        <path
+                          d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"
+                        />
+                      </svg>
+                      <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                        <path
+                          d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"
+                        />
+                      </svg>
+                    </div>
+                    <span class="text-text-secondary text-sm"
+                      >Hace 2 semanas</span
+                    >
+                  </div>
+                  <p class="text-text-secondary mb-3">
+                    ¡Perfecto! El pollo estaba súper fresco y de muy buena
+                    calidad. Lo usé para hacer caldo y quedó espectacular. El
+                    servicio de entrega también fue excelente. Muy recomendado.
+                  </p>
+                  <div class="flex items-center gap-4 text-sm">
+                    <button
+                      class="text-text-secondary hover:text-primary transition-colors flex items-center gap-1"
+                    >
+                      <svg
+                        class="w-4 h-4"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M14 10h4.764a2 2 0 011.789 2.894l-3.5 7A2 2 0 0115.263 21h-4.017c-.163 0-.326-.02-.485-.06L7 20m7-10V5a2 2 0 00-2-2h-.095c-.5 0-.905.405-.905.905 0 .714-.211 1.412-.608 2.006L7 11v9m7-10h-2M7 20H5a2 2 0 01-2-2v-6a2 2 0 012-2h2.5"
+                        />
+                      </svg>
+                      Útil (15)
+                    </button>
+                    <button
+                      class="text-text-secondary hover:text-primary transition-colors"
+                    >
+                      Responder
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Load More Reviews -->
+          <div class="text-center mt-8">
+            <button class="btn-secondary">Ver Más Reseñas</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="py-12 bg-surface">
+      <div class="container mx-auto px-4">
+        <div class="flex items-center justify-between mb-8">
+          <div>
+            <h2 class="text-2xl font-bold text-text-primary mb-2">
+              Productos Relacionados
+            </h2>
+            <p class="text-text-secondary">
+              Otros productos que podrían interesarte
+            </p>
+          </div>
+          <a
+            href="product_catalog.html"
+            class="text-primary hover:text-primary-700 font-medium flex items-center gap-2"
+          >
+            Ver todos
+            <svg
+              class="w-4 h-4"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 5l7 7-7 7"
+              />
+            </svg>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <!-- Related Product 1 -->
+          <div
+            class="product-card bg-surface border border-border rounded-xl p-4 group"
+          >
+            <div class="relative mb-4">
+              <img
+                src="https://images.pixabay.com/photo/2016/12/26/17/28/spit-roasted-chickens-1932834_960_720.jpg"
+                alt="Pechuga de Pollo"
+                class="w-full h-40 object-cover rounded-lg"
+                loading="lazy"
+                onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;"
+              />
+            </div>
+            <div class="space-y-2">
+              <h3 class="font-semibold text-text-primary">Pechuga de Pollo</h3>
+              <p class="text-sm text-text-secondary">Por kg</p>
+              <div class="flex items-center gap-2">
+                <span class="text-lg font-bold text-primary">S/ 12.90</span>
+              </div>
+              <button
+                class="w-full bg-primary text-white py-2 rounded-md hover:bg-primary-700 transition-colors"
+              >
+                Agregar al Carrito
+              </button>
+            </div>
+          </div>
+
+          <!-- Related Product 2 -->
+          <div
+            class="product-card bg-surface border border-border rounded-xl p-4 group"
+          >
+            <div class="relative mb-4">
+              <img
+                src="https://images.unsplash.com/photo-1518492104633-130d0cc84637?auto=format&fit=crop&w=400&q=80"
+                alt="Muslos de Pollo"
+                class="w-full h-40 object-cover rounded-lg"
+                loading="lazy"
+                onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;"
+              />
+              <div class="absolute top-2 right-2">
+                <span
+                  class="bg-accent text-white text-xs px-2 py-1 rounded-full"
+                  >Oferta</span
+                >
+              </div>
+            </div>
+            <div class="space-y-2">
+              <h3 class="font-semibold text-text-primary">Muslos de Pollo</h3>
+              <p class="text-sm text-text-secondary">Por kg</p>
+              <div class="flex items-center gap-2">
+                <span class="text-lg font-bold text-primary">S/ 7.50</span>
+                <span class="text-sm text-text-secondary line-through"
+                  >S/ 9.00</span
+                >
+              </div>
+              <button
+                class="w-full bg-primary text-white py-2 rounded-md hover:bg-primary-700 transition-colors"
+              >
+                Agregar al Carrito
+              </button>
+            </div>
+          </div>
+
+          <!-- Related Product 3 -->
+          <div
+            class="product-card bg-surface border border-border rounded-xl p-4 group"
+          >
+            <div class="relative mb-4">
+              <img
+                src="https://images.pexels.com/photos/2338407/pexels-photo-2338407.jpeg?auto=compress&cs=tinysrgb&w=400"
+                alt="Alitas de Pollo"
+                class="w-full h-40 object-cover rounded-lg"
+                loading="lazy"
+                onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;"
+              />
+            </div>
+            <div class="space-y-2">
+              <h3 class="font-semibold text-text-primary">Alitas de Pollo</h3>
+              <p class="text-sm text-text-secondary">Por kg</p>
+              <div class="flex items-center gap-2">
+                <span class="text-lg font-bold text-primary">S/ 9.80</span>
+              </div>
+              <button
+                class="w-full bg-primary text-white py-2 rounded-md hover:bg-primary-700 transition-colors"
+              >
+                Agregar al Carrito
+              </button>
+            </div>
+          </div>
+
+          <!-- Related Product 4 -->
+          <div
+            class="product-card bg-surface border border-border rounded-xl p-4 group"
+          >
+            <div class="relative mb-4">
+              <img
+                src="https://images.pixabay.com/photo/2017/06/29/20/09/meat-2455595_960_720.jpg"
+                alt="Carne de Res"
+                class="w-full h-40 object-cover rounded-lg"
+                loading="lazy"
+                onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;"
+              />
+            </div>
+            <div class="space-y-2">
+              <h3 class="font-semibold text-text-primary">Lomo de Res</h3>
+              <p class="text-sm text-text-secondary">Por kg</p>
+              <div class="flex items-center gap-2">
+                <span class="text-lg font-bold text-primary">S/ 24.90</span>
+              </div>
+              <button
+                class="w-full bg-primary text-white py-2 rounded-md hover:bg-primary-700 transition-colors"
+              >
+                Agregar al Carrito
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-text-primary text-white py-12">
+      <div class="container mx-auto px-4">
+        <div class="grid md:grid-cols-4 gap-8">
+          <!-- Company Info -->
+          <div class="space-y-4">
+            <div class="flex items-center space-x-2">
+              <svg
+                class="w-8 h-8 text-primary"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M7 4V2C7 1.45 7.45 1 8 1H16C16.55 1 17 1.45 17 2V4H20C20.55 4 21 4.45 21 5S20.55 6 20 6H19V19C19 20.1 18.1 21 17 21H7C5.9 21 5 20.1 5 19V6H4C3.45 6 3 5.55 3 5S3.45 4 4 4H7ZM9 3V4H15V3H9ZM7 6V19H17V6H7Z"
+                />
+              </svg>
+              <span class="text-xl font-bold">SuperMarket Online</span>
+            </div>
+            <p class="text-secondary-300">
+              Tu supermercado digital de confianza en Perú
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div>
+            <h4 class="font-semibold mb-4">Enlaces Rápidos</h4>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="homepage.html"
+                  class="text-secondary-300 hover:text-white transition-colors"
+                  >Inicio</a
+                >
+              </li>
+              <li>
+                <a
+                  href="product_catalog.html"
+                  class="text-secondary-300 hover:text-white transition-colors"
+                  >Catálogo</a
+                >
+              </li>
+              <li>
+                <a
+                  href="user_dashboard.html"
+                  class="text-secondary-300 hover:text-white transition-colors"
+                  >Mi Cuenta</a
+                >
+              </li>
+              <li>
+                <a
+                  href="order_history.html"
+                  class="text-secondary-300 hover:text-white transition-colors"
+                  >Mis Pedidos</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Customer Service -->
+          <div>
+            <h4 class="font-semibold mb-4">Atención al Cliente</h4>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="javascript:void(0)"
+                  class="text-secondary-300 hover:text-white transition-colors"
+                  >Centro de Ayuda</a
+                >
+              </li>
+              <li>
+                <a
+                  href="javascript:void(0)"
+                  class="text-secondary-300 hover:text-white transition-colors"
+                  >Políticas de Entrega</a
+                >
+              </li>
+              <li>
+                <a
+                  href="javascript:void(0)"
+                  class="text-secondary-300 hover:text-white transition-colors"
+                  >Términos y Condiciones</a
+                >
+              </li>
+              <li>
+                <a
+                  href="javascript:void(0)"
+                  class="text-secondary-300 hover:text-white transition-colors"
+                  >Contacto</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact Info -->
+          <div>
+            <h4 class="font-semibold mb-4">Contacto</h4>
+            <div class="space-y-2">
+              <p class="text-secondary-300">📞 (01) 234-5678</p>
+              <p class="text-secondary-300">📧 info@supermarketonline.pe</p>
+              <p class="text-secondary-300">📍 Lima, Perú</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="border-t border-secondary-600 mt-8 pt-8 text-center">
+          <p class="text-secondary-300">
+            © 2025 SuperMarket Online. Todos los derechos reservados.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating Chat Button -->
+    <button
+      class="fixed bottom-6 right-6 bg-primary text-white p-4 rounded-full shadow-floating hover:bg-primary-700 transition-colors z-50"
+    >
+      <svg
+        class="w-6 h-6"
+        fill="none"
+        stroke="currentColor"
+        viewBox="0 0 24 24"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"
+        />
+      </svg>
+    </button>
+
+    <script>
+      // Image Gallery Functions
+      function changeMainImage(thumbnail) {
+        const mainImage = document.getElementById("mainProductImage");
+        const thumbnailImg = thumbnail.querySelector("img");
+
+        // Update main image
+        mainImage.src = thumbnailImg.src;
+        mainImage.alt = thumbnailImg.alt;
+
+        // Update thumbnail borders
+        document.querySelectorAll(".thumbnail-btn").forEach((btn) => {
+          btn.classList.remove("border-primary");
+          btn.classList.add("border-border");
+        });
+        thumbnail.classList.remove("border-border");
+        thumbnail.classList.add("border-primary");
+      }
+
+      // Quantity Controls
+      function increaseQuantity() {
+        const quantityInput = document.getElementById("quantity");
+        const currentValue = parseInt(quantityInput.value);
+        const maxValue = parseInt(quantityInput.max);
+
+        if (currentValue < maxValue) {
+          quantityInput.value = currentValue + 1;
+        }
+      }
+
+      function decreaseQuantity() {
+        const quantityInput = document.getElementById("quantity");
+        const currentValue = parseInt(quantityInput.value);
+        const minValue = parseInt(quantityInput.min);
+
+        if (currentValue > minValue) {
+          quantityInput.value = currentValue - 1;
+        }
+      }
+
+      // Tab Navigation
+      function showTab(tabName) {
+        // Hide all tab contents
+        document.querySelectorAll(".tab-content").forEach((content) => {
+          content.classList.add("hidden");
+        });
+
+        // Remove active class from all tab buttons
+        document.querySelectorAll(".tab-btn").forEach((btn) => {
+          btn.classList.remove("active", "border-primary", "text-primary");
+          btn.classList.add("border-transparent", "text-text-secondary");
+        });
+
+        // Show selected tab content
+        document.getElementById(tabName).classList.remove("hidden");
+
+        // Add active class to clicked tab button
+        event.target.classList.add("active", "border-primary", "text-primary");
+        event.target.classList.remove(
+          "border-transparent",
+          "text-text-secondary",
+        );
+      }
+
+      function agregarAlCarrito() {
+        // Aquí puedes poner tu lógica de agregar al carrito
+        console.log("Producto agregado al carrito");
+
+        // Redirigir a la página de detalles del producto
+        window.location.href = "product_detail.html";
+      }
+    </script>
+  </body>
+</html>
+

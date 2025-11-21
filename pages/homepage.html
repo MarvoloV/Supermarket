@@ -1,0 +1,830 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SuperMarket Online - Tu Supermercado Digital</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  </head>
+  <body class="bg-background">
+    <!-- Header Navigation -->
+  <!-- Header Navigation -->
+<header class="bg-surface shadow-soft sticky top-0 z-50">
+  <div class="container mx-auto px-4">
+    <div class="flex items-center justify-between h-16">
+      <!-- Logo -->
+      <div class="flex items-center space-x-2">
+        <span class="text-xl font-bold text-primary">SuperMarket Online</span>
+      </div>
+
+      <!-- Navigation Links (desktop) -->
+      <nav class="hidden md:flex items-center space-x-6">
+        <a href="homepage.html" class="text-primary font-medium">Inicio</a>
+        <a
+          href="product_catalog.html"
+          class="text-text-secondary hover:text-primary transition-colors"
+          >Catálogo</a
+        >
+        <a
+          href="user_dashboard.html"
+          class="text-text-secondary hover:text-primary transition-colors"
+          >Mi Cuenta</a
+        >
+        <a
+          href="order_history.html"
+          class="text-text-secondary hover:text-primary transition-colors"
+          >Mis Pedidos</a
+        >
+      </nav>
+
+      <!-- Cart and User Actions -->
+      <div class="flex items-center space-x-4">
+        <button
+          class="relative p-2 text-text-secondary hover:text-primary transition-colors"
+        >
+          <svg
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+            />
+          </svg>
+        </button>
+
+        <a
+          href="shopping_cart.html"
+          class="relative p-2 text-text-secondary hover:text-primary transition-colors"
+        >
+          <svg
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M3 3h2l.4 2M7 13h10l4-8H5.4m0 0L7 13m0 0l-2.5 5M7 13l2.5 5m0 0h8"
+            />
+          </svg>
+          <span
+            class="absolute -top-1 -right-1 bg-accent text-white text-xs rounded-full w-5 h-5 flex items-center justify-center"
+          >3</span>
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button
+          id="mobile-menu-button"
+          class="md:hidden p-2 text-text-secondary"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+        >
+          <svg
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Menu (inicia oculto) -->
+  <nav
+    id="mobile-menu"
+    class="md:hidden bg-surface border-t border-border hidden"
+  >
+    <div class="container mx-auto px-4 py-4 space-y-2">
+      <a
+        href="homepage.html"
+        class="block py-2 text-text-primary hover:text-primary"
+      >
+        Inicio
+      </a>
+      <a
+        href="product_catalog.html"
+        class="block py-2 text-text-secondary hover:text-primary"
+      >
+        Catálogo
+      </a>
+      <a
+        href="user_dashboard.html"
+        class="block py-2 text-text-secondary hover:text-primary"
+      >
+        Mi Cuenta
+      </a>
+      <a
+        href="order_history.html"
+        class="block py-2 text-text-secondary hover:text-primary"
+      >
+        Mis Pedidos
+      </a>
+    </div>
+  </nav>
+</header>
+
+
+    <!-- Hero Banner Section -->
+    <section
+      class="relative bg-gradient-to-r from-primary-50 to-accent-100 overflow-hidden"
+    >
+      <div class="container mx-auto px-4 py-12 lg:py-20">
+        <div class="grid lg:grid-cols-2 gap-8 items-center">
+          <div class="space-y-6">
+            <h1
+              class="text-4xl lg:text-6xl font-bold text-text-primary leading-tight"
+            >
+              Tu Supermercado
+              <span class="text-primary">Online</span>
+            </h1>
+            <p class="text-lg text-text-secondary max-w-md">
+              Compra todos tus productos favoritos desde casa. Entrega rápida y
+              segura en toda Lima.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+              <a
+                href="product_catalog.html"
+                class="btn-primary px-8 py-3 text-center"
+              >
+                Explorar Productos
+              </a>
+              <button class="btn-secondary px-8 py-3">Ver Ofertas</button>
+            </div>
+          </div>
+          <div class="relative">
+            <img
+              src="https://images.pexels.com/photos/264636/pexels-photo-264636.jpeg?auto=compress&cs=tinysrgb&w=800"
+              alt="Productos frescos del supermercado"
+              class="w-full h-96 object-cover rounded-2xl shadow-floating"
+              loading="lazy"
+              onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promotional Banners -->
+    <section class="py-8 bg-surface">
+      <div class="container mx-auto px-4">
+        <div class="grid md:grid-cols-3 gap-6">
+          <!-- Banner 1 -->
+          <div
+            class="relative bg-gradient-to-r from-success-100 to-success-200 rounded-xl p-6 overflow-hidden"
+          >
+            <div class="relative z-10">
+              <h3 class="text-xl font-bold text-success-600 mb-2">
+                Ofertas de Temporada
+              </h3>
+              <p class="text-success-700 mb-4">
+                Hasta 40% de descuento en productos seleccionados
+              </p>
+              <button
+                class="bg-success text-white px-4 py-2 rounded-md hover:bg-success-600 transition-colors"
+              >
+                Ver Ofertas
+              </button>
+            </div>
+            <div class="absolute -right-4 -bottom-4 opacity-20">
+              <svg
+                class="w-24 h-24 text-success-600"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M12 2L13.09 8.26L20 9L13.09 9.74L12 16L10.91 9.74L4 9L10.91 8.26L12 2Z"
+                />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Banner 2 -->
+          <div
+            class="relative bg-gradient-to-r from-accent-100 to-accent-200 rounded-xl p-6 overflow-hidden"
+          >
+            <div class="relative z-10">
+              <h3 class="text-xl font-bold text-accent-600 mb-2">
+                Entrega Gratis
+              </h3>
+              <p class="text-accent-700 mb-4">En compras mayores a S/ 80.00</p>
+              <button
+                class="bg-accent text-white px-4 py-2 rounded-md hover:bg-accent-600 transition-colors"
+              >
+                Comprar Ahora
+              </button>
+            </div>
+            <div class="absolute -right-4 -bottom-4 opacity-20">
+              <svg
+                class="w-24 h-24 text-accent-600"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M20 8H4V6C4 4.9 4.9 4 6 4H18C19.1 4 20 4.9 20 6V8ZM4 19V10H20V19C20 20.1 19.1 21 18 21H6C4.9 21 4 20.1 4 19Z"
+                />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Banner 3 -->
+          <div
+            class="relative bg-gradient-to-r from-primary-100 to-primary-200 rounded-xl p-6 overflow-hidden"
+          >
+            <div class="relative z-10">
+              <h3 class="text-xl font-bold text-primary-600 mb-2">
+                Productos Frescos
+              </h3>
+              <p class="text-primary-700 mb-4">
+                Calidad garantizada todos los días
+              </p>
+              <button
+                class="bg-primary text-white px-4 py-2 rounded-md hover:bg-primary-700 transition-colors"
+              >
+                Descubrir
+              </button>
+            </div>
+            <div class="absolute -right-4 -bottom-4 opacity-20">
+              <svg
+                class="w-24 h-24 text-primary-600"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M12 2C13.1 2 14 2.9 14 4C14 5.1 13.1 6 12 6C10.9 6 10 5.1 10 4C10 2.9 10.9 2 12 2ZM21 9V7L15 1H9V3H7V1H5V7H3V9H1V11H3V21C3 22.1 3.9 23 5 23H19C20.1 23 21 22.1 21 21V11H23V9H21Z"
+                />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Tiles -->
+    <section class="py-12 bg-background">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-10">
+          <h2 class="text-3xl font-bold text-text-primary mb-4">
+            Explora Nuestras Categorías
+          </h2>
+          <p class="text-text-secondary max-w-2xl mx-auto">
+            Encuentra todo lo que necesitas organizizado por categorías para una
+            experiencia de compra más fácil
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+          <!-- Category 1 -->
+          <a
+            href="product_catalog.html"
+            class="group bg-surface rounded-xl p-6 text-center hover:shadow-elevated transition-all duration-200 hover:scale-102"
+          >
+            <div
+              class="w-16 h-16 mx-auto mb-4 bg-success-100 rounded-full flex items-center justify-center group-hover:bg-success-200 transition-colors"
+            >
+              <img
+                src="https://images.pixabay.com/photo/2016/08/11/08/04/vegetables-1584999_960_720.jpg"
+                alt="Frutas y Verduras"
+                class="w-10 h-10 object-cover rounded-full"
+                loading="lazy"
+                onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;"
+              />
+            </div>
+            <h3 class="font-semibold text-text-primary mb-1">
+              Frutas y Verduras
+            </h3>
+            <p class="text-sm text-text-secondary">Productos frescos</p>
+          </a>
+
+          <!-- Category 2 -->
+          <a
+            href="product_catalog.html"
+            class="group bg-surface rounded-xl p-6 text-center hover:shadow-elevated transition-all duration-200 hover:scale-102"
+          >
+            <div
+              class="w-16 h-16 mx-auto mb-4 bg-accent-100 rounded-full flex items-center justify-center group-hover:bg-accent-200 transition-colors"
+            >
+              <img
+                src="https://images.pexels.com/photos/1435904/pexels-photo-1435904.jpeg?auto=compress&cs=tinysrgb&w=400"
+                alt="Carnes y Aves"
+                class="w-10 h-10 object-cover rounded-full"
+                loading="lazy"
+                onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;"
+              />
+            </div>
+            <h3 class="font-semibold text-text-primary mb-1">Carnes y Aves</h3>
+            <p class="text-sm text-text-secondary">Proteínas frescas</p>
+          </a>
+
+          <!-- Category 3 -->
+          <a
+            href="product_catalog.html"
+            class="group bg-surface rounded-xl p-6 text-center hover:shadow-elevated transition-all duration-200 hover:scale-102"
+          >
+            <div
+              class="w-16 h-16 mx-auto mb-4 bg-primary-100 rounded-full flex items-center justify-center group-hover:bg-primary-200 transition-colors"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=400&q=80"
+                alt="Lácteos"
+                class="w-10 h-10 object-cover rounded-full"
+                loading="lazy"
+                onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;"
+              />
+            </div>
+            <h3 class="font-semibold text-text-primary mb-1">Lácteos</h3>
+            <p class="text-sm text-text-secondary">Leche y derivados</p>
+          </a>
+
+          <!-- Category 4 -->
+          <a
+            href="product_catalog.html"
+            class="group bg-surface rounded-xl p-6 text-center hover:shadow-elevated transition-all duration-200 hover:scale-102"
+          >
+            <div
+              class="w-16 h-16 mx-auto mb-4 bg-warning-100 rounded-full flex items-center justify-center group-hover:bg-warning-200 transition-colors"
+            >
+              <img
+                src="https://images.pixabay.com/photo/2014/12/11/02/55/bread-563593_960_720.jpg"
+                alt="Panadería"
+                class="w-10 h-10 object-cover rounded-full"
+                loading="lazy"
+                onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;"
+              />
+            </div>
+            <h3 class="font-semibold text-text-primary mb-1">Panadería</h3>
+            <p class="text-sm text-text-secondary">Pan fresco diario</p>
+          </a>
+
+          <!-- Category 5 -->
+          <a
+            href="product_catalog.html"
+            class="group bg-surface rounded-xl p-6 text-center hover:shadow-elevated transition-all duration-200 hover:scale-102"
+          >
+            <div
+              class="w-16 h-16 mx-auto mb-4 bg-secondary-100 rounded-full flex items-center justify-center group-hover:bg-secondary-200 transition-colors"
+            >
+              <img
+                src="https://images.pexels.com/photos/4099238/pexels-photo-4099238.jpeg?auto=compress&cs=tinysrgb&w=400"
+                alt="Limpieza"
+                class="w-10 h-10 object-cover rounded-full"
+                loading="lazy"
+                onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;"
+              />
+            </div>
+            <h3 class="font-semibold text-text-primary mb-1">Limpieza</h3>
+            <p class="text-sm text-text-secondary">Productos de hogar</p>
+          </a>
+
+          <!-- Category 6 -->
+          <a
+            href="product_catalog.html"
+            class="group bg-surface rounded-xl p-6 text-center hover:shadow-elevated transition-all duration-200 hover:scale-102"
+          >
+            <div
+              class="w-16 h-16 mx-auto mb-4 bg-error-100 rounded-full flex items-center justify-center group-hover:bg-error-200 transition-colors"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=400&q=80"
+                alt="Cuidado Personal"
+                class="w-10 h-10 object-cover rounded-full"
+                loading="lazy"
+                onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;"
+              />
+            </div>
+            <h3 class="font-semibold text-text-primary mb-1">
+              Cuidado Personal
+            </h3>
+            <p class="text-sm text-text-secondary">Higiene y belleza</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="py-12 bg-surface">
+      <div class="container mx-auto px-4">
+        <div class="flex items-center justify-between mb-8">
+          <div>
+            <h2 class="text-3xl font-bold text-text-primary mb-2">
+              Productos Destacados
+            </h2>
+            <p class="text-text-secondary">Los más vendidos de la semana</p>
+          </div>
+          <a
+            href="product_catalog.html"
+            class="text-primary hover:text-primary-700 font-medium flex items-center gap-2"
+          >
+            Ver todos
+            <svg
+              class="w-4 h-4"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 5l7 7-7 7"
+              />
+            </svg>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+          <!-- Product 1 -->
+          <div
+            class="product-card bg-surface border border-border rounded-xl p-4 group"
+          >
+            <div class="relative mb-4">
+              <img
+                src="https://images.pexels.com/photos/1435904/pexels-photo-1435904.jpeg?auto=compress&cs=tinysrgb&w=400"
+                alt="Pollo Entero Fresco"
+                class="w-full h-40 object-cover rounded-lg"
+                loading="lazy"
+                onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;"
+              />
+              <div class="absolute top-2 right-2">
+                <span
+                  class="bg-success text-white text-xs px-2 py-1 rounded-full"
+                  >-15%</span
+                >
+              </div>
+            </div>
+            <div class="space-y-2">
+              <h3 class="font-semibold text-text-primary">
+                Pollo Entero Fresco
+              </h3>
+              <p class="text-sm text-text-secondary">Por kg</p>
+              <div class="flex items-center gap-2">
+                <span class="text-lg font-bold text-primary">S/ 8.50</span>
+                <span class="text-sm text-text-secondary line-through"
+                  >S/ 10.00</span
+                >
+              </div>
+              <button
+                class="w-full bg-primary text-white py-2 rounded-md hover:bg-primary-700 transition-colors"
+                onclick="agregarAlCarrito()"
+              >
+                Agregar al Carrito
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+          <div
+            class="product-card bg-surface border border-border rounded-xl p-4 group"
+          >
+            <div class="relative mb-4">
+              <img
+                src="https://images.pixabay.com/photo/2016/08/11/08/04/vegetables-1584999_960_720.jpg"
+                alt="Tomates Frescos"
+                class="w-full h-40 object-cover rounded-lg"
+                loading="lazy"
+                onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;"
+              />
+            </div>
+            <div class="space-y-2">
+              <h3 class="font-semibold text-text-primary">Tomates Frescos</h3>
+              <p class="text-sm text-text-secondary">Por kg</p>
+              <div class="flex items-center gap-2">
+                <span class="text-lg font-bold text-primary">S/ 4.20</span>
+              </div>
+              <button
+                class="w-full bg-primary text-white py-2 rounded-md hover:bg-primary-700 transition-colors"
+                onclick="agregarAlCarrito()"
+              >
+                Agregar al Carrito
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div
+            class="product-card bg-surface border border-border rounded-xl p-4 group"
+          >
+            <div class="relative mb-4">
+              <img
+                src="https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=400&q=80"
+                alt="Leche Entera"
+                class="w-full h-40 object-cover rounded-lg"
+                loading="lazy"
+                onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;"
+              />
+              <div class="absolute top-2 right-2">
+                <span
+                  class="bg-accent text-white text-xs px-2 py-1 rounded-full"
+                  >Nuevo</span
+                >
+              </div>
+            </div>
+            <div class="space-y-2">
+              <h3 class="font-semibold text-text-primary">
+                Leche Entera Gloria
+              </h3>
+              <p class="text-sm text-text-secondary">1 Litro</p>
+              <div class="flex items-center gap-2">
+                <span class="text-lg font-bold text-primary">S/ 3.80</span>
+              </div>
+              <button
+                class="w-full bg-primary text-white py-2 rounded-md hover:bg-primary-700 transition-colors"
+              >
+                Agregar al Carrito
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 4 -->
+          <div
+            class="product-card bg-surface border border-border rounded-xl p-4 group"
+          >
+            <div class="relative mb-4">
+              <img
+                src="https://images.pixabay.com/photo/2014/12/11/02/55/bread-563593_960_720.jpg"
+                alt="Pan Integral"
+                class="w-full h-40 object-cover rounded-lg"
+                loading="lazy"
+                onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;"
+              />
+            </div>
+            <div class="space-y-2">
+              <h3 class="font-semibold text-text-primary">
+                Pan Integral Bimbo
+              </h3>
+              <p class="text-sm text-text-secondary">500g</p>
+              <div class="flex items-center gap-2">
+                <span class="text-lg font-bold text-primary">S/ 5.50</span>
+              </div>
+              <button
+                class="w-full bg-primary text-white py-2 rounded-md hover:bg-primary-700 transition-colors"
+              >
+                Agregar al Carrito
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Store Information -->
+    <section class="py-12 bg-background">
+      <div class="container mx-auto px-4">
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Delivery Info -->
+          <div class="text-center">
+            <div
+              class="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4"
+            >
+              <svg
+                class="w-8 h-8 text-primary"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"
+                />
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold text-text-primary mb-2">
+              Entrega Rápida
+            </h3>
+            <p class="text-text-secondary">
+              Recibe tus productos en 2-4 horas en Lima Metropolitana
+            </p>
+          </div>
+
+          <!-- Quality Guarantee -->
+          <div class="text-center">
+            <div
+              class="w-16 h-16 bg-success-100 rounded-full flex items-center justify-center mx-auto mb-4"
+            >
+              <svg
+                class="w-8 h-8 text-success"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                />
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold text-text-primary mb-2">
+              Calidad Garantizada
+            </h3>
+            <p class="text-text-secondary">
+              Productos frescos seleccionados con los más altos estándares
+            </p>
+          </div>
+
+          <!-- Customer Support -->
+          <div class="text-center">
+            <div
+              class="w-16 h-16 bg-accent-100 rounded-full flex items-center justify-center mx-auto mb-4"
+            >
+              <svg
+                class="w-8 h-8 text-accent"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192L5.636 18.364M12 2.25a9.75 9.75 0 100 19.5 9.75 9.75 0 000-19.5z"
+                />
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold text-text-primary mb-2">
+              Soporte 24/7
+            </h3>
+            <p class="text-text-secondary">
+              Atención al cliente disponible todos los días del año
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-text-primary text-white py-12">
+      <div class="container mx-auto px-4">
+        <div class="grid md:grid-cols-4 gap-8">
+          <!-- Company Info -->
+          <div class="space-y-4">
+            <div class="flex items-center space-x-2">
+              <svg
+                class="w-8 h-8 text-primary"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M7 4V2C7 1.45 7.45 1 8 1H16C16.55 1 17 1.45 17 2V4H20C20.55 4 21 4.45 21 5S20.55 6 20 6H19V19C19 20.1 18.1 21 17 21H7C5.9 21 5 20.1 5 19V6H4C3.45 6 3 5.55 3 5S3.45 4 4 4H7ZM9 3V4H15V3H9ZM7 6V19H17V6H7Z"
+                />
+              </svg>
+              <span class="text-xl font-bold">SuperMarket Online</span>
+            </div>
+            <p class="text-secondary-300">
+              Tu supermercado digital de confianza en Perú
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div>
+            <h4 class="font-semibold mb-4">Enlaces Rápidos</h4>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="homepage.html"
+                  class="text-secondary-300 hover:text-white transition-colors"
+                  >Inicio</a
+                >
+              </li>
+              <li>
+                <a
+                  href="product_catalog.html"
+                  class="text-secondary-300 hover:text-white transition-colors"
+                  >Catálogo</a
+                >
+              </li>
+              <li>
+                <a
+                  href="user_dashboard.html"
+                  class="text-secondary-300 hover:text-white transition-colors"
+                  >Mi Cuenta</a
+                >
+              </li>
+              <li>
+                <a
+                  href="order_history.html"
+                  class="text-secondary-300 hover:text-white transition-colors"
+                  >Mis Pedidos</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Customer Service -->
+          <div>
+            <h4 class="font-semibold mb-4">Atención al Cliente</h4>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="javascript:void(0)"
+                  class="text-secondary-300 hover:text-white transition-colors"
+                  >Centro de Ayuda</a
+                >
+              </li>
+              <li>
+                <a
+                  href="javascript:void(0)"
+                  class="text-secondary-300 hover:text-white transition-colors"
+                  >Políticas de Entrega</a
+                >
+              </li>
+              <li>
+                <a
+                  href="javascript:void(0)"
+                  class="text-secondary-300 hover:text-white transition-colors"
+                  >Términos y Condiciones</a
+                >
+              </li>
+              <li>
+                <a
+                  href="javascript:void(0)"
+                  class="text-secondary-300 hover:text-white transition-colors"
+                  >Contacto</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact Info -->
+          <div>
+            <h4 class="font-semibold mb-4">Contacto</h4>
+            <div class="space-y-2">
+              <p class="text-secondary-300">📞 (01) 234-5678</p>
+              <p class="text-secondary-300">📧 info@supermarketonline.pe</p>
+              <p class="text-secondary-300">📍 Lima, Perú</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="border-t border-secondary-600 mt-8 pt-8 text-center">
+          <p class="text-secondary-300">
+            © 2025 SuperMarket Online. Todos los derechos reservados.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating Chat Button -->
+    <button
+      class="fixed bottom-6 right-6 bg-primary text-white p-4 rounded-full shadow-floating hover:bg-primary-700 transition-colors z-50"
+    >
+      <svg
+        class="w-6 h-6"
+        fill="none"
+        stroke="currentColor"
+        viewBox="0 0 24 24"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"
+        />
+      </svg>
+    </button>
+    <script>
+  function agregarAlCarrito() {
+    // Aquí puedes poner tu lógica de agregar al carrito
+    console.log("Producto agregado al carrito");
+
+    // Redirigir a la página de detalles del producto
+    window.location.href = "product_details.html";
+  }
+
+  // Toggle menú mobile
+  const mobileMenuButton = document.getElementById("mobile-menu-button");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  if (mobileMenuButton && mobileMenu) {
+    mobileMenuButton.addEventListener("click", () => {
+      const isHidden = mobileMenu.classList.contains("hidden");
+      mobileMenu.classList.toggle("hidden");
+
+      // Accesibilidad (opcional)
+      mobileMenuButton.setAttribute("aria-expanded", String(isHidden));
+    });
+  }
+</script>
+
+  </body>
+</html>
+

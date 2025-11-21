@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Iniciar Sesión - SuperMarket Online</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/login.css" />
+  </head>
+  <body>
+    <!-- Header Navigation -->
+    <header class="header">
+      <div class="container">
+        <div class="header-content">
+          <!-- Logo -->
+          <div class="logo">
+            <a href="homepage.html">SuperMarket Online</a>
+          </div>
+
+          <!-- Navigation Links -->
+          <nav class="nav">
+            <a href="homepage.html">Inicio</a>
+            <a href="product_catalog.html">Catálogo</a>
+            <a href="user_dashboard.html">Mi Cuenta</a>
+            <a href="order_history.html">Mis Pedidos</a>
+          </nav>
+
+          <!-- Cart and User Actions -->
+          <div class="header-actions">
+            <a href="shopping_cart.html" class="cart-link">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M3 3h2l.4 2M7 13h10l4-8H5.4m0 0L7 13m0 0l-2.5 5M7 13l2.5 5m0 0h8"
+                />
+              </svg>
+              <span class="cart-badge">3</span>
+            </a>
+            <button class="mobile-menu-btn">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h16M4 18h16"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Login Section -->
+    <section class="main-section">
+      <div class="container">
+        <div class="login-container">
+          <!-- Login Card -->
+          <div class="login-card">
+            <div class="login-header">
+              <h1 class="login-title">Iniciar Sesión</h1>
+              <p class="login-subtitle">
+                Accede a tu cuenta de SuperMarket Online
+              </p>
+            </div>
+
+            <!-- Login Form -->
+            <form id="loginForm" class="form">
+              <!-- Email Field -->
+              <div class="form-group">
+                <label for="email" class="form-label">
+                  Correo Electrónico
+                </label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  required
+                  class="form-input"
+                  placeholder="tu@email.com"
+                />
+              </div>
+
+              <!-- Password Field -->
+              <div class="form-group">
+                <label for="password" class="form-label"> Contraseña </label>
+                <div class="password-container">
+                  <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    required
+                    class="form-input"
+                    placeholder="Ingresa tu contraseña"
+                    style="padding-right: 3rem"
+                  />
+                  <button
+                    type="button"
+                    id="togglePassword"
+                    class="password-toggle"
+                  >
+                    <svg
+                      id="eyeOpen"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"
+                      />
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"
+                      />
+                    </svg>
+                    <svg
+                      id="eyeClosed"
+                      class="hidden"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M13.875 18.825A10.05 10.05 0 0112 19c-4.478 0-8.268-2.943-9.543-7a9.97 9.97 0 011.563-3.029m5.858.908a3 3 0 114.243 4.243M9.878 9.878l4.242 4.242M9.878 9.878L3 3m6.878 6.878L21 21"
+                      />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Remember Me & Forgot Password -->
+              <div class="form-options">
+                <label class="checkbox-container">
+                  <input type="checkbox" id="remember" class="checkbox" />
+                  <span
+                    style="font-size: 0.875rem; color: var(--text-secondary)"
+                    >Recordarme</span
+                  >
+                </label>
+                <a href="#" class="forgot-link"> ¿Olvidaste tu contraseña? </a>
+              </div>
+
+              <!-- Submit Button -->
+              <button type="submit" class="submit-btn">Iniciar Sesión</button>
+            </form>
+
+            <!-- Social Login -->
+            <div class="divider">
+              <div class="divider-line"></div>
+              <div class="divider-text">O continúa con</div>
+            </div>
+
+            <div class="social-buttons">
+              <button class="social-btn">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    fill="#4285F4"
+                    d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"
+                  />
+                  <path
+                    fill="#34A853"
+                    d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"
+                  />
+                  <path
+                    fill="#FBBC05"
+                    d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"
+                  />
+                  <path
+                    fill="#EA4335"
+                    d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"
+                  />
+                </svg>
+                Google
+              </button>
+
+              <button class="social-btn">
+                <svg fill="#1877F2" viewBox="0 0 24 24">
+                  <path
+                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
+                  />
+                </svg>
+                Facebook
+              </button>
+            </div>
+
+            <!-- Register Link -->
+            <div class="register-link">
+              <p>
+                ¿No tienes una cuenta?
+                <a href="register.html"> Regístrate aquí </a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- Company Info -->
+          <div class="footer-section">
+            <div class="footer-logo">
+              <svg fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M7 4V2C7 1.45 7.45 1 8 1H16C16.55 1 17 1.45 17 2V4H20C20.55 4 21 4.45 21 5S20.55 6 20 6H19V19C19 20.1 18.1 21 17 21H7C5.9 21 5 20.1 5 19V6H4C3.45 6 3 5.55 3 5S3.45 4 4 4H7ZM9 3V4H15V3H9ZM7 6V19H17V6H7Z"
+                />
+              </svg>
+              <span>SuperMarket Online</span>
+            </div>
+            <p style="color: var(--secondary-300)">
+              Tu supermercado digital de confianza en Perú
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="footer-section">
+            <h4 class="footer-title">Enlaces Rápidos</h4>
+            <ul class="footer-links">
+              <li><a href="homepage.html">Inicio</a></li>
+              <li><a href="product_catalog.html">Catálogo</a></li>
+              <li><a href="user_dashboard.html">Mi Cuenta</a></li>
+              <li><a href="order_history.html">Mis Pedidos</a></li>
+            </ul>
+          </div>
+
+          <!-- Customer Service -->
+          <div class="footer-section">
+            <h4 class="footer-title">Atención al Cliente</h4>
+            <ul class="footer-links">
+              <li><a href="javascript:void(0)">Centro de Ayuda</a></li>
+              <li><a href="javascript:void(0)">Políticas de Entrega</a></li>
+              <li><a href="javascript:void(0)">Términos y Condiciones</a></li>
+              <li><a href="javascript:void(0)">Contacto</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="footer-section">
+            <h4 class="footer-title">Contacto</h4>
+            <div style="display: flex; flex-direction: column; gap: 0.5rem">
+              <p style="color: var(--secondary-300)">📞 (01) 234-5678</p>
+              <p style="color: var(--secondary-300)">
+                📧 info@supermarketonline.pe
+              </p>
+              <p style="color: var(--secondary-300)">📍 Lima, Perú</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2025 SuperMarket Online. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Toggle password visibility
+      document
+        .getElementById("togglePassword")
+        .addEventListener("click", function () {
+          const password = document.getElementById("password");
+          const eyeOpen = document.getElementById("eyeOpen");
+          const eyeClosed = document.getElementById("eyeClosed");
+
+          if (password.type === "password") {
+            password.type = "text";
+            eyeOpen.classList.add("hidden");
+            eyeClosed.classList.remove("hidden");
+          } else {
+            password.type = "password";
+            eyeOpen.classList.remove("hidden");
+            eyeClosed.classList.add("hidden");
+          }
+        });
+
+      document
+        .getElementById("loginForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          const email = document.getElementById("email").value;
+          const password = document.getElementById("password").value;
+          const remember = document.getElementById("remember").checked;
+
+          const submitButton = e.target.querySelector('button[type="submit"]');
+          const originalText = submitButton.textContent;
+          submitButton.textContent = "Iniciando sesión...";
+          submitButton.disabled = true;
+
+          setTimeout(() => {
+            submitButton.textContent = originalText;
+            submitButton.disabled = false;
+
+            if (email && password) {
+              alert("¡Login exitoso! Redirigiendo...");
+            } else {
+              alert("Por favor completa todos los campos requeridos.");
+            }
+          }, 1500);
+        });
+    </script>
+  </body>
+</html>
+

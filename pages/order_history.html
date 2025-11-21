@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Historial de Pedidos - SuperMarket Online</title>
+  <link rel="stylesheet" href="../css/main.css" />
+  <link rel="stylesheet" href="../css/order-history.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fsupermarke6015back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background">
+  <!-- Header Navigation (se mantiene igual, usa main.css) -->
+  <header class="bg-surface shadow-soft sticky top-0 z-50">
+    <div class="container mx-auto px-4">
+      <div class="flex items-center justify-between h-16">
+        <div class="flex items-center space-x-2">
+          <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M7 4V2C7 1.45 7.45 1 8 1H16C16.55 1 17 1.45 17 2V4H20C20.55 4 21 4.45 21 5S20.55 6 20 6H19V19C19 20.1 18.1 21 17 21H7C5.9 21 5 20.1 5 19V6H4C3.45 6 3 5.55 3 5S3.45 4 4 4H7ZM9 3V4H15V3H9ZM7 6V19H17V6H7Z"/>
+            <path d="M9 8V17H11V8H9ZM13 8V17H15V8H13Z"/>
+          </svg>
+          <span class="text-xl font-bold text-primary">SuperMarket Online</span>
+        </div>
+        <nav class="hidden md:flex items-center space-x-6">
+          <a href="homepage.html" class="text-text-secondary hover:text-primary transition-colors">Inicio</a>
+          <a href="product_catalog.html" class="text-text-secondary hover:text-primary transition-colors">Catálogo</a>
+          <a href="user_dashboard.html" class="text-text-secondary hover:text-primary transition-colors">Mi Cuenta</a>
+          <a href="order_history.html" class="text-primary font-medium">Mis Pedidos</a>
+        </nav>
+        <div class="flex items-center space-x-4">
+          <button class="relative p-2 text-text-secondary hover:text-primary transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+            </svg>
+          </button>
+          <a href="shopping_cart.html" class="relative p-2 text-text-secondary hover:text-primary transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4m0 0L7 13m0 0l-2.5 5M7 13l2.5 5m0 0h8"/>
+            </svg>
+            <span class="absolute -top-1 -right-1 bg-accent text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">3</span>
+          </a>
+          <button class="md:hidden p-2 text-text-secondary">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Orders (BEM) -->
+  <main class="orders">
+    <!-- Breadcrumb -->
+    <section class="orders__breadcrumb">
+      <div class="orders__container">
+        <nav class="orders-breadcrumb">
+          <a href="homepage.html" class="orders-breadcrumb__link">Inicio</a>
+          <span class="orders-breadcrumb__sep" aria-hidden="true"></span>
+          <a href="user_dashboard.html" class="orders-breadcrumb__link">Mi Cuenta</a>
+          <span class="orders-breadcrumb__sep" aria-hidden="true"></span>
+          <span class="orders-breadcrumb__current">Historial de Pedidos</span>
+        </nav>
+      </div>
+    </section>
+
+    <!-- Header / Hero -->
+    <section class="orders__hero">
+      <div class="orders__container orders-hero">
+        <div class="orders-hero__left">
+          <h1 class="orders-hero__title">Historial de Pedidos</h1>
+          <p class="orders-hero__subtitle">Revisa todos tus pedidos anteriores y su estado actual</p>
+        </div>
+        <div class="orders-hero__actions">
+          <button class="btn-secondary orders-hero__export">
+            <svg class="orders-hero__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+            </svg>
+            Exportar PDF
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filtros -->
+    <section class="orders__filters">
+      <div class="orders__container orders-filters">
+        <div class="orders-filters__search">
+          <input class="orders-filters__input" type="text" placeholder="Buscar por número de pedido o producto..." />
+          <svg class="orders-filters__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+          </svg>
+        </div>
+
+        <div class="orders-filters__select">
+          <select class="orders-filters__control">
+            <option value>Todos los estados</option>
+            <option value="delivered">Entregado</option>
+            <option value="in-transit">En tránsito</option>
+            <option value="processing">Procesando</option>
+            <option value="cancelled">Cancelado</option>
+          </select>
+        </div>
+
+        <div class="orders-filters__select">
+          <select class="orders-filters__control">
+            <option value>Último período</option>
+            <option value="7days">Últimos 7 días</option>
+            <option value="30days">Últimos 30 días</option>
+            <option value="3months">Últimos 3 meses</option>
+            <option value="6months">Últimos 6 meses</option>
+            <option value="1year">Último año</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Estadísticas -->
+      <div class="orders__container orders-stats">
+        <div class="orders-stats__item orders-stats__item--primary">
+          <div class="orders-stats__value">12</div>
+          <div class="orders-stats__label">Total Pedidos</div>
+        </div>
+        <div class="orders-stats__item orders-stats__item--success">
+          <div class="orders-stats__value">10</div>
+          <div class="orders-stats__label">Entregados</div>
+        </div>
+        <div class="orders-stats__item orders-stats__item--accent">
+          <div class="orders-stats__value">1</div>
+          <div class="orders-stats__label">En Tránsito</div>
+        </div>
+        <div class="orders-stats__item orders-stats__item--secondary">
+          <div class="orders-stats__value">S/ 1,245.80</div>
+          <div class="orders-stats__label">Total Gastado</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lista de pedidos -->
+    <section class="orders__list">
+      <div class="orders__container orders-list">
+        <!-- Pedido 1 -->
+        <article class="order-card">
+          <div class="order-card__body">
+            <div class="order-card__head">
+              <div class="order-card__meta">
+                <h3 class="order-card__id">#ORD-2025-001234</h3>
+                <p class="order-card__date">Pedido realizado el 10 Sep 2025</p>
+              </div>
+              <span class="badge badge--transit">
+                <svg class="badge__icon" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M20 8H4V6C4 4.9 4.9 4 6 4H18C19.1 4 20 4.9 20 6V8ZM4 19V10H20V19C20 20.1 19.1 21 18 21H6C4.9 21 4 20.1 4 19Z"/>
+                </svg>
+                En Tránsito
+              </span>
+            </div>
+
+            <div class="order-card__summary">
+              <div class="order-card__amount">
+                <div class="order-card__total">S/ 156.90</div>
+                <div class="order-card__items">5 productos</div>
+              </div>
+              <div class="order-card__actions">
+                <button class="btn-primary order-card__btn">Rastrear Pedido</button>
+                <button class="btn-secondary order-card__btn" onclick="toggleOrderDetails('order1')">Ver Detalles</button>
+              </div>
+            </div>
+
+            <!-- Detalles -->
+            <div id="order1" class="order-card__details is-hidden">
+              <div class="order-details">
+                <!-- Productos -->
+                <div class="order-details__col">
+                  <h4 class="order-details__title">Productos Pedidos</h4>
+
+                  <div class="order-item">
+                    <img class="order-item__thumb" src="https://images.pexels.com/photos/1435904/pexels-photo-1435904.jpeg?auto=compress&cs=tinysrgb&w=100" alt="Pollo Entero" loading="lazy"
+                      onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;">
+                    <div class="order-item__info">
+                      <p class="order-item__name">Pollo Entero Fresco</p>
+                      <p class="order-item__qty">Cantidad: 2 kg</p>
+                    </div>
+                    <div class="order-item__price">S/ 17.00</div>
+                  </div>
+
+                  <div class="order-item">
+                    <img class="order-item__thumb" src="https://images.pixabay.com/photo/2016/08/11/08/04/vegetables-1584999_960_720.jpg" alt="Tomates" loading="lazy"
+                      onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;">
+                    <div class="order-item__info">
+                      <p class="order-item__name">Tomates Frescos</p>
+                      <p class="order-item__qty">Cantidad: 3 kg</p>
+                    </div>
+                    <div class="order-item__price">S/ 12.60</div>
+                  </div>
+
+                  <div class="order-item">
+                    <img class="order-item__thumb" src="https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=100&q=80" alt="Leche" loading="lazy"
+                      onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;">
+                    <div class="order-item__info">
+                      <p class="order-item__name">Leche Entera Gloria</p>
+                      <p class="order-item__qty">Cantidad: 3 unidades</p>
+                    </div>
+                    <div class="order-item__price">S/ 11.40</div>
+                  </div>
+                </div>
+
+                <!-- Entrega y pago -->
+                <div class="order-details__col">
+                  <h4 class="order-details__title">Información de Entrega</h4>
+
+                  <div class="kv">
+                    <p class="kv__label">Dirección de Entrega</p>
+                    <p class="kv__value">Av. Javier Prado Este 4200, San Borja, Lima</p>
+                  </div>
+
+                  <div class="kv">
+                    <p class="kv__label">Fecha de Entrega Estimada</p>
+                    <p class="kv__value kv__value--emph">12 Sep 2025, 2:00 PM - 4:00 PM</p>
+                  </div>
+
+                  <div class="kv">
+                    <p class="kv__label">Método de Pago</p>
+                    <p class="kv__value">Tarjeta de Crédito ****1234</p>
+                  </div>
+
+                  <div class="totals">
+                    <div class="totals__row"><span>Subtotal:</span><span>S/ 141.00</span></div>
+                    <div class="totals__row"><span>Envío:</span><span>S/ 15.90</span></div>
+                    <div class="totals__row totals__row--strong"><span>Total:</span><span>S/ 156.90</span></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="order-actions">
+                <button class="btn-primary order-actions__btn">Volver a Pedir</button>
+                <button class="btn-secondary order-actions__btn">Descargar Factura</button>
+                <button class="btn-secondary order-actions__btn">Contactar Soporte</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Pedido 2 -->
+        <article class="order-card">
+          <div class="order-card__body">
+            <div class="order-card__head">
+              <div class="order-card__meta">
+                <h3 class="order-card__id">#ORD-2025-001233</h3>
+                <p class="order-card__date">Pedido realizado el 05 Sep 2025</p>
+              </div>
+              <span class="badge badge--delivered">
+                <svg class="badge__icon" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+                Entregado
+              </span>
+            </div>
+
+            <div class="order-card__summary">
+              <div class="order-card__amount">
+                <div class="order-card__total">S/ 89.50</div>
+                <div class="order-card__items">3 productos</div>
+              </div>
+              <div class="order-card__actions">
+                <button class="btn-primary order-card__btn">Volver a Pedir</button>
+                <button class="btn-secondary order-card__btn" onclick="toggleOrderDetails('order2')">Ver Detalles</button>
+              </div>
+            </div>
+
+            <div id="order2" class="order-card__details is-hidden">
+              <div class="order-details">
+                <div class="order-details__col">
+                  <h4 class="order-details__title">Productos Pedidos</h4>
+
+                  <div class="order-item">
+                    <img class="order-item__thumb" src="https://images.pixabay.com/photo/2014/12/11/02/55/bread-563593_960_720.jpg" alt="Pan Integral" loading="lazy"
+                      onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;">
+                    <div class="order-item__info">
+                      <p class="order-item__name">Pan Integral Bimbo</p>
+                      <p class="order-item__qty">Cantidad: 2 unidades</p>
+                    </div>
+                    <div class="order-item__price">S/ 11.00</div>
+                  </div>
+
+                  <div class="order-item">
+                    <img class="order-item__thumb" src="https://images.pexels.com/photos/4099238/pexels-photo-4099238.jpeg?auto=compress&cs=tinysrgb&w=100" alt="Detergente" loading="lazy"
+                      onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;">
+                    <div class="order-item__info">
+                      <p class="order-item__name">Detergente Ariel</p>
+                      <p class="order-item__qty">Cantidad: 1 unidad</p>
+                    </div>
+                    <div class="order-item__price">S/ 24.90</div>
+                  </div>
+
+                  <div class="order-item">
+                    <img class="order-item__thumb" src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=100&q=80" alt="Champú" loading="lazy"
+                      onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;">
+                    <div class="order-item__info">
+                      <p class="order-item__name">Champú Head & Shoulders</p>
+                      <p class="order-item__qty">Cantidad: 1 unidad</p>
+                    </div>
+                    <div class="order-item__price">S/ 18.50</div>
+                  </div>
+                </div>
+
+                <div class="order-details__col">
+                  <h4 class="order-details__title">Información de Entrega</h4>
+
+                  <div class="kv">
+                    <p class="kv__label">Dirección de Entrega</p>
+                    <p class="kv__value">Av. Javier Prado Este 4200, San Borja, Lima</p>
+                  </div>
+
+                  <div class="kv">
+                    <p class="kv__label">Fecha de Entrega</p>
+                    <p class="kv__value kv__value--emph">06 Sep 2025, 3:30 PM</p>
+                    <p class="kv__hint kv__hint--ok">✓ Entregado exitosamente</p>
+                  </div>
+
+                  <div class="kv">
+                    <p class="kv__label">Método de Pago</p>
+                    <p class="kv__value">Efectivo</p>
+                  </div>
+
+                  <div class="totals">
+                    <div class="totals__row"><span>Subtotal:</span><span>S/ 54.40</span></div>
+                    <div class="totals__row"><span>Envío:</span><span class="totals__ok">Gratis</span></div>
+                    <div class="totals__row"><span>Descuento:</span><span class="totals__ok">-S/ 4.90</span></div>
+                    <div class="totals__row totals__row--strong"><span>Total:</span><span>S/ 89.50</span></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="order-actions">
+                <button class="btn-primary order-actions__btn">Volver a Pedir</button>
+                <button class="btn-secondary order-actions__btn">Descargar Factura</button>
+                <button class="btn-secondary order-actions__btn">Calificar Productos</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Pedido 3 (Procesando) -->
+        <article class="order-card">
+          <div class="order-card__body">
+            <div class="order-card__head">
+              <div class="order-card__meta">
+                <h3 class="order-card__id">#ORD-2025-001232</h3>
+                <p class="order-card__date">Pedido realizado el 01 Sep 2025</p>
+              </div>
+              <span class="badge badge--processing">
+                <svg class="badge__icon badge__icon--spin" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2V6M12 18V22M4.93 4.93L7.76 7.76M16.24 16.24L19.07 19.07M2 12H6M18 12H22M4.93 19.07L7.76 16.24M16.24 7.76L19.07 4.93"/>
+                </svg>
+                Procesando
+              </span>
+            </div>
+
+            <div class="order-card__summary">
+              <div class="order-card__amount">
+                <div class="order-card__total">S/ 234.70</div>
+                <div class="order-card__items">8 productos</div>
+              </div>
+              <div class="order-card__actions">
+                <button class="btn-secondary order-card__btn order-card__btn--danger">Cancelar</button>
+                <button class="btn-secondary order-card__btn" onclick="toggleOrderDetails('order3')">Ver Detalles</button>
+              </div>
+            </div>
+
+            <div id="order3" class="order-card__details is-hidden"><!-- detalles opcionales --></div>
+          </div>
+        </article>
+
+        <!-- Cargar más -->
+        <div class="orders-list__more">
+          <button class="btn-secondary orders-list__more-btn">Cargar Más Pedidos</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (se mantiene igual, usa main.css) -->
+  <footer class="bg-text-primary text-white py-12">
+    <div class="container mx-auto px-4">
+      <!-- ...contenido igual al original... -->
+      <div class="grid md:grid-cols-4 gap-8">
+        <div class="space-y-4">
+          <div class="flex items-center space-x-2">
+            <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M7 4V2C7 1.45 7.45 1 8 1H16C16.55 1 17 1.45 17 2V4H20C20.55 4 21 4.45 21 5S20.55 6 20 6H19V19C19 20.1 18.1 21 17 21H7C5.9 21 5 20.1 5 19V6H4C3.45 6 3 5.55 3 5S3.45 4 4 4H7ZM9 3V4H15V3H9ZM7 6V19H17V6H7Z"/>
+            </svg>
+            <span class="text-xl font-bold">SuperMarket Online</span>
+          </div>
+          <p class="text-secondary-300">Tu supermercado digital de confianza en Perú</p>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4">Enlaces Rápidos</h4>
+          <ul class="space-y-2">
+            <li><a href="homepage.html" class="text-secondary-300 hover:text-white transition-colors">Inicio</a></li>
+            <li><a href="product_catalog.html" class="text-secondary-300 hover:text-white transition-colors">Catálogo</a></li>
+            <li><a href="user_dashboard.html" class="text-secondary-300 hover:text-white transition-colors">Mi Cuenta</a></li>
+            <li><a href="order_history.html" class="text-secondary-300 hover:text-white transition-colors">Mis Pedidos</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4">Atención al Cliente</h4>
+          <ul class="space-y-2">
+            <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-colors">Centro de Ayuda</a></li>
+            <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-colors">Políticas de Entrega</a></li>
+            <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-colors">Términos y Condiciones</a></li>
+            <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-colors">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4">Contacto</h4>
+          <div class="space-y-2">
+            <p class="text-secondary-300">📞 (01) 234-5678</p>
+            <p class="text-secondary-300">📧 info@supermarketonline.pe</p>
+            <p class="text-secondary-300">📍 Lima, Perú</p>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-secondary-600 mt-8 pt-8 text-center">
+        <p class="text-secondary-300">© 2025 SuperMarket Online. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón chat flotante (igual que original) -->
+  <button class="fixed bottom-6 right-6 bg-primary text-white p-4 rounded-full shadow-floating hover:bg-primary-700 transition-colors z-50" aria-label="Abrir chat">
+    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+    </svg>
+  </button>
+
+  <!-- Toggle Details -->
+  <script>
+    function toggleOrderDetails(orderId) {
+      const el = document.getElementById(orderId);
+      const hidden = el.classList.contains('is-hidden');
+      if (hidden) {
+        el.classList.remove('is-hidden');
+        el.classList.add('animate-fade-in');
+      } else {
+        el.classList.add('is-hidden');
+        el.classList.remove('animate-fade-in');
+      }
+    }
+  </script>
+</body>
+</html>
